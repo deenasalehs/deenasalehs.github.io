@@ -94,6 +94,32 @@ nav.site-nav a:hover{ color:var(--accent); }
   margin:0 0 30px;
 }
 
+/* Animated hero: fade-in photo and cycling word */
+.hero-photo{
+  width:104px;
+  height:104px;
+  border-radius:50%;
+  object-fit:cover;
+  margin:0 0 22px;
+  box-shadow:0 0 0 4px var(--accent-soft);
+}
+.hero-animated{
+  animation:heroFadeIn 0.9s ease-out;
+}
+.hero-cycle{
+  color:var(--accent);
+  transition:opacity 0.3s ease;
+  display:inline-block;
+}
+@keyframes heroFadeIn{
+  from{ opacity:0; transform:translateY(10px); }
+  to{ opacity:1; transform:translateY(0); }
+}
+@media (prefers-reduced-motion: reduce){
+  .hero-animated{ animation:none; }
+  .hero-cycle{ transition:none; }
+}
+
 /* Page header (inner pages) */
 .page-head{
   max-width:var(--maxw);
