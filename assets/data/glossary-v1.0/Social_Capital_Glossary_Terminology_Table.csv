@@ -1,0 +1,47 @@
+Concept ID,Part (English),Part (Arabic),Part (Turkish),Principal term (English),Principal term (Arabic),Principal term (Turkish),Alternative terms (English),Alternative terms (Arabic),Alternative terms (Turkish)
+SCG-001,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,Social capital,رأس المال الاجتماعي,Sosyal sermaye,,,Toplumsal sermaye
+SCG-002,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,Bonding social capital,رأس المال الاجتماعي الترابطي,Bağlayıcı sosyal sermaye,,,Dayanışmacı sosyal sermaye; Birleştirici sosyal sermaye; Bağlayan sosyal sermaye
+SCG-003,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,Bridging social capital,رأس المال الاجتماعي التجسيري,Köprü kurucu sosyal sermaye,,رأس المال الاجتماعي الجسري,Köprü kuran sosyal sermaye; Köprüleyen sosyal sermaye; Aracı sosyal sermaye
+SCG-004,Trust,الثقة,Güven,Generalized trust,الثقة المعممة,Genelleştirilmiş güven,Social trust,الثقة الاجتماعية؛ الثقة المجتمعية المعممة,Genelleşmiş güven; Sosyal güven
+SCG-005,Trust,الثقة,Güven,Institutional trust,الثقة في المؤسسات,Kurumsal güven,Confidence in institutions,الثقة المؤسسية؛ الثقة بالمؤسسات العامة,Kurumlara duyulan güven düzeyi; Siyasi kurumlara güven
+SCG-006,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,Linking social capital,رأس المال الاجتماعي الرابط,Bağlantı kurucu sosyal sermaye,Linking social capital; Vertical social capital,رأس المال الاجتماعي العمودي,Dikey sosyal sermaye
+SCG-007,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,Cognitive social capital,رأس المال الاجتماعي المعرفي,Bilişsel sosyal sermaye,,رأس المال الاجتماعي الإدراكي,
+SCG-008,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,Structural social capital,رأس المال الاجتماعي الهيكلي,Yapısal sosyal sermaye,,رأس المال الاجتماعي البنائي,
+SCG-009,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,Relational social capital,رأس المال الاجتماعي العلائقي,İlişkisel sosyal sermaye,,رأس المال الاجتماعي العلاقاتي,
+SCG-010,Trust,الثقة,Güven,Particularized trust,الثقة محدودة النطاق,Belirli kişi ve gruplara yönelik güven,Particular social trust; Knowledge based trust,الثقة المخصصة؛ الثقة الخاصة؛ الثقة الشخصية,Özelleştirilmiş güven; Kısmi güven; Spesifik güven
+SCG-011,Trust,الثقة,Güven,Interpersonal trust,الثقة بين الأفراد,Kişiler arası güven,,الثقة الاجتماعية المتبادلة؛ الثقة الشخصية؛ الثقة بين الأشخاص,Kişilerarası güven
+SCG-012,Trust,الثقة,Güven,Political trust,الثقة السياسية,Siyasal güven,,الدعم المنتشر (diffuse support)؛ الدعم النوعي (specific support),Siyasi güven
+SCG-013,Trust,الثقة,Güven,Ingroup trust,الثقة داخل الجماعة,Grup içi güven,,الثقة في أفراد الجماعة,İç grup güveni
+SCG-014,Trust,الثقة,Güven,Outgroup trust,الثقة تجاه الجماعات الخارجية,Dış gruplara yönelik güven,,الثقة خارج الجماعة؛ الثقة في الجماعات الأخرى,Grup dışı güven; Dış grup güveni
+SCG-015,Trust,الثقة,Güven,Trustworthiness,الجدارة بالثقة,Güvenilirlik,,الموثوقية,Güvenilir olma
+SCG-016,Trust,الثقة,Güven,Radius of trust,نطاق الثقة,Güven yarıçapı,Trust radius,دائرة الثقة؛ نصف قطر الثقة,Güven çemberi
+SCG-017,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,Social networks,الشبكات الاجتماعية,Sosyal ağlar,,شبكات العلاقات الاجتماعية,Toplumsal ilişki ağları
+SCG-018,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,Strong ties,الروابط القوية,Güçlü bağlar,,العلاقات القوية,Güçlü ilişkiler
+SCG-019,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,Weak ties,الروابط الضعيفة,Zayıf bağlar,,العلاقات الضعيفة,Zayıf ilişkiler
+SCG-020,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,Reciprocity,المعاملة بالمثل,Karşılıklılık,,التبادلية؛ رد الجميل,Mütekabiliyet
+SCG-021,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,Individual social capital,رأس المال الاجتماعي الفردي,Bireysel sosyal sermaye,,رأس المال الاجتماعي للأفراد,Birey düzeyinde sosyal sermaye
+SCG-022,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,Collective social capital,رأس المال الاجتماعي الجمعي,Kolektif sosyal sermaye,,رأس المال الاجتماعي الجماعي,Toplumsal düzeyde sosyal sermaye
+SCG-023,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,Network density,كثافة الشبكة,Ağ yoğunluğu,,كثافة الروابط,Ağ yoğunluğu (density)
+SCG-024,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,Network diversity,تنوّع الشبكة,Ağ çeşitliliği,,تنوع الاتصالات؛ تنوّع تكوين الشبكة,Ağ çeşitliliği (network diversity)
+SCG-025,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,Structural holes,الفجوات الهيكلية,Yapısal boşluklar,,الثغرات البنيوية؛ الثقوب البنيوية؛ الفجوات البنيوية,Yapısal boşluk
+SCG-026,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,Social embeddedness,التجذّر الاجتماعي,Toplumsal gömülülük,,الانغراس الاجتماعي؛ التضمّن الاجتماعي؛ الاكتناف الاجتماعي,Toplumsal gömülmüşlük; Toplumsal iç içe geçmişlik; Yerleşiklik
+SCG-027,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,Network closure,انغلاق الشبكة,Ağ kapalılığı,,إغلاق الشبكة,Ağ kapanımı
+SCG-028,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,Social support,الدعم الاجتماعي,Sosyal destek,,المساندة الاجتماعية,Toplumsal destek
+SCG-029,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,Solidarity,التضامن,Dayanışma,,التكافل,Birlik
+SCG-030,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,Social cohesion,التماسك الاجتماعي,Toplumsal uyum,,الترابط الاجتماعي,Sosyal uyum; Toplumsal bütünleşme
+SCG-031,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,Civic participation,المشاركة المدنية,Sivil katılım,,المشاركة المجتمعية,Yurttaşlık katılımı; Toplumsal katılım
+SCG-032,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,Collective action,الفعل الجماعي,Kolektif eylem,,الفعل الجمعي؛ العمل الجماعي,Ortak eylem
+SCG-033,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,Volunteering,العمل التطوعي,Gönüllülük,,التطوع,Gönüllü çalışma
+SCG-034,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,Social norms,المعايير الاجتماعية,Toplumsal normlar,,الأعراف الاجتماعية,Sosyal normlar
+SCG-035,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,Social exclusion,الإقصاء الاجتماعي,Sosyal dışlanma,,الاستبعاد الاجتماعي,Toplumsal dışlanma
+SCG-036,Institutions,المؤسسات,Kurumlar,Formal institutions,المؤسسات الرسمية,Resmî kurumlar,,المؤسسات النظامية,Biçimsel kurumlar
+SCG-037,Institutions,المؤسسات,Kurumlar,Informal institutions,المؤسسات غير الرسمية,Gayriresmî kurumlar,,الأعراف والقواعد غير المكتوبة,Resmî olmayan kurumlar; Gayri resmî kurumlar
+SCG-039,Institutions,المؤسسات,Kurumlar,Institutional complementarity,التكامل المؤسسي,Kurumsal tamamlayıcılık,,التكاملية المؤسسية,Kurumsal bütünleyicilik
+SCG-041,Informal exchange and kinship,التبادل غير الرسمي والقرابة,Gayriresmî değişim ve akrabalık,Wasta,الواسطة,Wasta,,الوساطة؛ وسطاء,
+SCG-042,Informal exchange and kinship,التبادل غير الرسمي والقرابة,Gayriresmî değişim ve akrabalık,Patronage,علاقات الرعاية,Patronaj,,المحسوبية؛ الرعاية السياسية؛ الباترونية,Kayırmacılık
+SCG-043,Informal exchange and kinship,التبادل غير الرسمي والقرابة,Gayriresmî değişim ve akrabalık,Clientelism,الزبائنية,Klientalizm,,الزبونية,Klientelizm; Kayırmacılık
+SCG-044,Informal exchange and kinship,التبادل غير الرسمي والقرابة,Gayriresmî değişim ve akrabalık,Kinship networks,شبكات القرابة,Akrabalık ağları,,شبكات الأقارب,Yakınlık ağları
+SCG-045,"Inequality, development and measurement",اللامساواة والتنمية والقياس,"Eşitsizlik, kalkınma ve ölçüm",Social capital and inequality,رأس المال الاجتماعي واللامساواة,Sosyal sermaye ve eşitsizlik,,رأس المال الاجتماعي والتفاوت,Sosyal sermaye ve gelir eşitsizliği
+SCG-046,"Inequality, development and measurement",اللامساواة والتنمية والقياس,"Eşitsizlik, kalkınma ve ölçüm",Negative social capital,رأس المال الاجتماعي السلبي,Olumsuz sosyal sermaye,,الجانب المظلم لرأس المال الاجتماعي,Sosyal sermayenin karanlık yüzü
+SCG-047,"Inequality, development and measurement",اللامساواة والتنمية والقياس,"Eşitsizlik, kalkınma ve ölçüm",Social capital and development,رأس المال الاجتماعي والتنمية,Sosyal sermaye ve kalkınma,,رأس المال الاجتماعي والتطور,Sosyal sermaye ve gelişme
+SCG-049,"Inequality, development and measurement",اللامساواة والتنمية والقياس,"Eşitsizlik, kalkınma ve ölçüm",Social capital measurement,قياس رأس المال الاجتماعي,Sosyal sermayenin ölçülmesi,,مقاييس رأس المال الاجتماعي,Sosyal sermaye ölçümü

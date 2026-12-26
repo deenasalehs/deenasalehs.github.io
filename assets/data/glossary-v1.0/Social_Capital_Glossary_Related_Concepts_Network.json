@@ -1,0 +1,2087 @@
+{
+ "meta": {
+  "title": "Social Capital: A Trilingual Academic Glossary",
+  "edition": "First Edition",
+  "version": "1.0",
+  "publication_date": "2026-12-28",
+  "author": "Deena Saleh",
+  "orcid": "https://orcid.org/0000-0003-4628-4064",
+  "doi": "10.5281/zenodo.25624668",
+  "doi_url": "https://doi.org/10.5281/zenodo.25624668",
+  "record": "https://zenodo.org/records/25624668",
+  "website": "https://deenasaleh.com/resources/glossary/",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "recommended_citation": "Saleh, D. (2026). Social capital: A trilingual academic glossary (1st ed., Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25624668",
+  "languages": [
+   "en",
+   "ar",
+   "tr"
+  ],
+  "concepts": 46,
+  "references": 157,
+  "figures": 12,
+  "peer_review": "None",
+  "notice": "Complementary digital resource derived from the published First Edition, Version 1.0 of \"Social Capital: A Trilingual Academic Glossary\" (Dr. Deena Saleh, 2026, DOI 10.5281/zenodo.25624668). The edition has not been peer reviewed. Original editorial content is released under CC BY 4.0. Works listed in the bibliography remain the property of their authors and publishers.",
+  "reference_verification_notice": "Inclusion in the bibliography is not a statement that a work was verified in depth. The edition distinguishes three levels of checking: bibliographic verification, abstract level verification and substantive verification. It does not claim that all 157 references were verified substantively. The record of checking is private and is not reproduced.",
+  "data_layer": "Generated from the approved source of the published edition. No text was edited. Related-concept links are untyped \"see also\" entries recorded in the glossary.",
+  "data_layer_version": "1.0 (2026-12)"
+ },
+ "method": {
+  "recorded_entries": 289,
+  "distinct_undirected_links": 220,
+  "reciprocal_links": 69,
+  "one_sided_links": 151,
+  "note": "The glossary records 289 related-concept entries. Counted as undirected pairs they make 220 distinct links. In 69 of these links each concept lists the other. In the other 151 only one concept lists the other. The links are untyped \"see also\" associations between concepts. They do not show causality, correlation, hierarchy or empirical relations, and they are not a validated theoretical network."
+ },
+ "nodes": [
+  {
+   "id": "SCG-001",
+   "slug": "social-capital",
+   "part": 1,
+   "terms": {
+    "en": "Social capital",
+    "ar": "رأس المال الاجتماعي",
+    "tr": "Sosyal sermaye"
+   },
+   "distinct_links": 22
+  },
+  {
+   "id": "SCG-002",
+   "slug": "bonding-social-capital",
+   "part": 1,
+   "terms": {
+    "en": "Bonding social capital",
+    "ar": "رأس المال الاجتماعي الترابطي",
+    "tr": "Bağlayıcı sosyal sermaye"
+   },
+   "distinct_links": 16
+  },
+  {
+   "id": "SCG-003",
+   "slug": "bridging-social-capital",
+   "part": 1,
+   "terms": {
+    "en": "Bridging social capital",
+    "ar": "رأس المال الاجتماعي التجسيري",
+    "tr": "Köprü kurucu sosyal sermaye"
+   },
+   "distinct_links": 16
+  },
+  {
+   "id": "SCG-004",
+   "slug": "generalized-trust",
+   "part": 2,
+   "terms": {
+    "en": "Generalized trust",
+    "ar": "الثقة المعممة",
+    "tr": "Genelleştirilmiş güven"
+   },
+   "distinct_links": 16
+  },
+  {
+   "id": "SCG-005",
+   "slug": "institutional-trust",
+   "part": 2,
+   "terms": {
+    "en": "Institutional trust",
+    "ar": "الثقة في المؤسسات",
+    "tr": "Kurumsal güven"
+   },
+   "distinct_links": 7
+  },
+  {
+   "id": "SCG-006",
+   "slug": "linking-social-capital",
+   "part": 1,
+   "terms": {
+    "en": "Linking social capital",
+    "ar": "رأس المال الاجتماعي الرابط",
+    "tr": "Bağlantı kurucu sosyal sermaye"
+   },
+   "distinct_links": 11
+  },
+  {
+   "id": "SCG-007",
+   "slug": "cognitive-social-capital",
+   "part": 1,
+   "terms": {
+    "en": "Cognitive social capital",
+    "ar": "رأس المال الاجتماعي المعرفي",
+    "tr": "Bilişsel sosyal sermaye"
+   },
+   "distinct_links": 5
+  },
+  {
+   "id": "SCG-008",
+   "slug": "structural-social-capital",
+   "part": 1,
+   "terms": {
+    "en": "Structural social capital",
+    "ar": "رأس المال الاجتماعي الهيكلي",
+    "tr": "Yapısal sosyal sermaye"
+   },
+   "distinct_links": 10
+  },
+  {
+   "id": "SCG-009",
+   "slug": "relational-social-capital",
+   "part": 1,
+   "terms": {
+    "en": "Relational social capital",
+    "ar": "رأس المال الاجتماعي العلائقي",
+    "tr": "İlişkisel sosyal sermaye"
+   },
+   "distinct_links": 6
+  },
+  {
+   "id": "SCG-010",
+   "slug": "particularized-trust",
+   "part": 2,
+   "terms": {
+    "en": "Particularized trust",
+    "ar": "الثقة محدودة النطاق",
+    "tr": "Belirli kişi ve gruplara yönelik güven"
+   },
+   "distinct_links": 10
+  },
+  {
+   "id": "SCG-011",
+   "slug": "interpersonal-trust",
+   "part": 2,
+   "terms": {
+    "en": "Interpersonal trust",
+    "ar": "الثقة بين الأفراد",
+    "tr": "Kişiler arası güven"
+   },
+   "distinct_links": 8
+  },
+  {
+   "id": "SCG-012",
+   "slug": "political-trust",
+   "part": 2,
+   "terms": {
+    "en": "Political trust",
+    "ar": "الثقة السياسية",
+    "tr": "Siyasal güven"
+   },
+   "distinct_links": 5
+  },
+  {
+   "id": "SCG-013",
+   "slug": "ingroup-trust",
+   "part": 2,
+   "terms": {
+    "en": "Ingroup trust",
+    "ar": "الثقة داخل الجماعة",
+    "tr": "Grup içi güven"
+   },
+   "distinct_links": 7
+  },
+  {
+   "id": "SCG-014",
+   "slug": "outgroup-trust",
+   "part": 2,
+   "terms": {
+    "en": "Outgroup trust",
+    "ar": "الثقة تجاه الجماعات الخارجية",
+    "tr": "Dış gruplara yönelik güven"
+   },
+   "distinct_links": 5
+  },
+  {
+   "id": "SCG-015",
+   "slug": "trustworthiness",
+   "part": 2,
+   "terms": {
+    "en": "Trustworthiness",
+    "ar": "الجدارة بالثقة",
+    "tr": "Güvenilirlik"
+   },
+   "distinct_links": 5
+  },
+  {
+   "id": "SCG-016",
+   "slug": "radius-of-trust",
+   "part": 2,
+   "terms": {
+    "en": "Radius of trust",
+    "ar": "نطاق الثقة",
+    "tr": "Güven yarıçapı"
+   },
+   "distinct_links": 6
+  },
+  {
+   "id": "SCG-017",
+   "slug": "social-networks",
+   "part": 3,
+   "terms": {
+    "en": "Social networks",
+    "ar": "الشبكات الاجتماعية",
+    "tr": "Sosyal ağlar"
+   },
+   "distinct_links": 18
+  },
+  {
+   "id": "SCG-018",
+   "slug": "strong-ties",
+   "part": 3,
+   "terms": {
+    "en": "Strong ties",
+    "ar": "الروابط القوية",
+    "tr": "Güçlü bağlar"
+   },
+   "distinct_links": 11
+  },
+  {
+   "id": "SCG-019",
+   "slug": "weak-ties",
+   "part": 3,
+   "terms": {
+    "en": "Weak ties",
+    "ar": "الروابط الضعيفة",
+    "tr": "Zayıf bağlar"
+   },
+   "distinct_links": 11
+  },
+  {
+   "id": "SCG-020",
+   "slug": "reciprocity",
+   "part": 4,
+   "terms": {
+    "en": "Reciprocity",
+    "ar": "المعاملة بالمثل",
+    "tr": "Karşılıklılık"
+   },
+   "distinct_links": 16
+  },
+  {
+   "id": "SCG-021",
+   "slug": "individual-social-capital",
+   "part": 1,
+   "terms": {
+    "en": "Individual social capital",
+    "ar": "رأس المال الاجتماعي الفردي",
+    "tr": "Bireysel sosyal sermaye"
+   },
+   "distinct_links": 10
+  },
+  {
+   "id": "SCG-022",
+   "slug": "collective-social-capital",
+   "part": 1,
+   "terms": {
+    "en": "Collective social capital",
+    "ar": "رأس المال الاجتماعي الجمعي",
+    "tr": "Kolektif sosyal sermaye"
+   },
+   "distinct_links": 10
+  },
+  {
+   "id": "SCG-023",
+   "slug": "network-density",
+   "part": 3,
+   "terms": {
+    "en": "Network density",
+    "ar": "كثافة الشبكة",
+    "tr": "Ağ yoğunluğu"
+   },
+   "distinct_links": 9
+  },
+  {
+   "id": "SCG-024",
+   "slug": "network-diversity",
+   "part": 3,
+   "terms": {
+    "en": "Network diversity",
+    "ar": "تنوّع الشبكة",
+    "tr": "Ağ çeşitliliği"
+   },
+   "distinct_links": 7
+  },
+  {
+   "id": "SCG-025",
+   "slug": "structural-holes",
+   "part": 3,
+   "terms": {
+    "en": "Structural holes",
+    "ar": "الفجوات الهيكلية",
+    "tr": "Yapısal boşluklar"
+   },
+   "distinct_links": 10
+  },
+  {
+   "id": "SCG-026",
+   "slug": "social-embeddedness",
+   "part": 3,
+   "terms": {
+    "en": "Social embeddedness",
+    "ar": "التجذّر الاجتماعي",
+    "tr": "Toplumsal gömülülük"
+   },
+   "distinct_links": 6
+  },
+  {
+   "id": "SCG-027",
+   "slug": "network-closure",
+   "part": 3,
+   "terms": {
+    "en": "Network closure",
+    "ar": "انغلاق الشبكة",
+    "tr": "Ağ kapalılığı"
+   },
+   "distinct_links": 8
+  },
+  {
+   "id": "SCG-028",
+   "slug": "social-support",
+   "part": 3,
+   "terms": {
+    "en": "Social support",
+    "ar": "الدعم الاجتماعي",
+    "tr": "Sosyal destek"
+   },
+   "distinct_links": 10
+  },
+  {
+   "id": "SCG-029",
+   "slug": "solidarity",
+   "part": 4,
+   "terms": {
+    "en": "Solidarity",
+    "ar": "التضامن",
+    "tr": "Dayanışma"
+   },
+   "distinct_links": 9
+  },
+  {
+   "id": "SCG-030",
+   "slug": "social-cohesion",
+   "part": 4,
+   "terms": {
+    "en": "Social cohesion",
+    "ar": "التماسك الاجتماعي",
+    "tr": "Toplumsal uyum"
+   },
+   "distinct_links": 8
+  },
+  {
+   "id": "SCG-031",
+   "slug": "civic-participation",
+   "part": 4,
+   "terms": {
+    "en": "Civic participation",
+    "ar": "المشاركة المدنية",
+    "tr": "Sivil katılım"
+   },
+   "distinct_links": 7
+  },
+  {
+   "id": "SCG-032",
+   "slug": "collective-action",
+   "part": 4,
+   "terms": {
+    "en": "Collective action",
+    "ar": "الفعل الجماعي",
+    "tr": "Kolektif eylem"
+   },
+   "distinct_links": 7
+  },
+  {
+   "id": "SCG-033",
+   "slug": "volunteering",
+   "part": 4,
+   "terms": {
+    "en": "Volunteering",
+    "ar": "العمل التطوعي",
+    "tr": "Gönüllülük"
+   },
+   "distinct_links": 6
+  },
+  {
+   "id": "SCG-034",
+   "slug": "social-norms",
+   "part": 4,
+   "terms": {
+    "en": "Social norms",
+    "ar": "المعايير الاجتماعية",
+    "tr": "Toplumsal normlar"
+   },
+   "distinct_links": 12
+  },
+  {
+   "id": "SCG-035",
+   "slug": "social-exclusion",
+   "part": 4,
+   "terms": {
+    "en": "Social exclusion",
+    "ar": "الإقصاء الاجتماعي",
+    "tr": "Sosyal dışlanma"
+   },
+   "distinct_links": 12
+  },
+  {
+   "id": "SCG-036",
+   "slug": "formal-institutions",
+   "part": 5,
+   "terms": {
+    "en": "Formal institutions",
+    "ar": "المؤسسات الرسمية",
+    "tr": "Resmî kurumlar"
+   },
+   "distinct_links": 6
+  },
+  {
+   "id": "SCG-037",
+   "slug": "informal-institutions",
+   "part": 5,
+   "terms": {
+    "en": "Informal institutions",
+    "ar": "المؤسسات غير الرسمية",
+    "tr": "Gayriresmî kurumlar"
+   },
+   "distinct_links": 8
+  },
+  {
+   "id": "SCG-039",
+   "slug": "institutional-complementarity",
+   "part": 5,
+   "terms": {
+    "en": "Institutional complementarity",
+    "ar": "التكامل المؤسسي",
+    "tr": "Kurumsal tamamlayıcılık"
+   },
+   "distinct_links": 3
+  },
+  {
+   "id": "SCG-041",
+   "slug": "wasta",
+   "part": 6,
+   "terms": {
+    "en": "Wasta",
+    "ar": "الواسطة",
+    "tr": "Wasta"
+   },
+   "distinct_links": 14
+  },
+  {
+   "id": "SCG-042",
+   "slug": "patronage",
+   "part": 6,
+   "terms": {
+    "en": "Patronage",
+    "ar": "علاقات الرعاية",
+    "tr": "Patronaj"
+   },
+   "distinct_links": 7
+  },
+  {
+   "id": "SCG-043",
+   "slug": "clientelism",
+   "part": 6,
+   "terms": {
+    "en": "Clientelism",
+    "ar": "الزبائنية",
+    "tr": "Klientalizm"
+   },
+   "distinct_links": 9
+  },
+  {
+   "id": "SCG-044",
+   "slug": "kinship-networks",
+   "part": 6,
+   "terms": {
+    "en": "Kinship networks",
+    "ar": "شبكات القرابة",
+    "tr": "Akrabalık ağları"
+   },
+   "distinct_links": 10
+  },
+  {
+   "id": "SCG-045",
+   "slug": "social-capital-and-inequality",
+   "part": 7,
+   "terms": {
+    "en": "Social capital and inequality",
+    "ar": "رأس المال الاجتماعي واللامساواة",
+    "tr": "Sosyal sermaye ve eşitsizlik"
+   },
+   "distinct_links": 10
+  },
+  {
+   "id": "SCG-046",
+   "slug": "negative-social-capital",
+   "part": 7,
+   "terms": {
+    "en": "Negative social capital",
+    "ar": "رأس المال الاجتماعي السلبي",
+    "tr": "Olumsuz sosyal sermaye"
+   },
+   "distinct_links": 8
+  },
+  {
+   "id": "SCG-047",
+   "slug": "social-capital-and-development",
+   "part": 7,
+   "terms": {
+    "en": "Social capital and development",
+    "ar": "رأس المال الاجتماعي والتنمية",
+    "tr": "Sosyal sermaye ve kalkınma"
+   },
+   "distinct_links": 10
+  },
+  {
+   "id": "SCG-049",
+   "slug": "social-capital-measurement",
+   "part": 7,
+   "terms": {
+    "en": "Social capital measurement",
+    "ar": "قياس رأس المال الاجتماعي",
+    "tr": "Sosyal sermayenin ölçülmesi"
+   },
+   "distinct_links": 13
+  }
+ ],
+ "links": [
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-002",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-003",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-004",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-006",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-007",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-008",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-009",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-017",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-020",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-021",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-022",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-026",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-028",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-029",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-030",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-031",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-032",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-034",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-035",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-046",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-047",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-001",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-003",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-006",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-008",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-010",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-013",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-018",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-019",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-027",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-029",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-035",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-041",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-044",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-046",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-047",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-002",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-004",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-006",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-008",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-014",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-017",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-018",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-019",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-024",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-025",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-030",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-031",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-035",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-047",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-003",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-005",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-007",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-010",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-011",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-012",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-014",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-016",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-020",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-022",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-029",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-030",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-032",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-047",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-004",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-005",
+   "concept_b": "SCG-006",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-005",
+   "concept_b": "SCG-010",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-005",
+   "concept_b": "SCG-011",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-005",
+   "concept_b": "SCG-012",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-005",
+   "concept_b": "SCG-015",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-005",
+   "concept_b": "SCG-036",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-006",
+   "concept_b": "SCG-019",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-006",
+   "concept_b": "SCG-041",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-006",
+   "concept_b": "SCG-042",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-006",
+   "concept_b": "SCG-043",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-006",
+   "concept_b": "SCG-045",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-006",
+   "concept_b": "SCG-047",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-006",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-007",
+   "concept_b": "SCG-008",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-007",
+   "concept_b": "SCG-009",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-007",
+   "concept_b": "SCG-034",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-008",
+   "concept_b": "SCG-009",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-008",
+   "concept_b": "SCG-017",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-008",
+   "concept_b": "SCG-018",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-008",
+   "concept_b": "SCG-019",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-008",
+   "concept_b": "SCG-021",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-008",
+   "concept_b": "SCG-026",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-009",
+   "concept_b": "SCG-010",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-009",
+   "concept_b": "SCG-020",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-009",
+   "concept_b": "SCG-026",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-010",
+   "concept_b": "SCG-011",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-010",
+   "concept_b": "SCG-013",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-010",
+   "concept_b": "SCG-015",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-010",
+   "concept_b": "SCG-016",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-010",
+   "concept_b": "SCG-020",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-010",
+   "concept_b": "SCG-044",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-011",
+   "concept_b": "SCG-012",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-011",
+   "concept_b": "SCG-013",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-011",
+   "concept_b": "SCG-014",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-011",
+   "concept_b": "SCG-015",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-011",
+   "concept_b": "SCG-016",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-012",
+   "concept_b": "SCG-015",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-012",
+   "concept_b": "SCG-043",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-013",
+   "concept_b": "SCG-014",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-013",
+   "concept_b": "SCG-016",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-013",
+   "concept_b": "SCG-018",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-013",
+   "concept_b": "SCG-044",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-014",
+   "concept_b": "SCG-016",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-015",
+   "concept_b": "SCG-020",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-016",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-018",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-019",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-020",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-021",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-022",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-023",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-024",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-025",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-026",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-027",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-028",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-035",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-037",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-044",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-017",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-018",
+   "concept_b": "SCG-019",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-018",
+   "concept_b": "SCG-020",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-018",
+   "concept_b": "SCG-021",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-018",
+   "concept_b": "SCG-023",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-018",
+   "concept_b": "SCG-028",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-018",
+   "concept_b": "SCG-044",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-019",
+   "concept_b": "SCG-020",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-019",
+   "concept_b": "SCG-021",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-019",
+   "concept_b": "SCG-023",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-019",
+   "concept_b": "SCG-024",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-019",
+   "concept_b": "SCG-025",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-020",
+   "concept_b": "SCG-028",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-020",
+   "concept_b": "SCG-029",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-020",
+   "concept_b": "SCG-032",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-020",
+   "concept_b": "SCG-033",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-020",
+   "concept_b": "SCG-034",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-020",
+   "concept_b": "SCG-041",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-020",
+   "concept_b": "SCG-043",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-020",
+   "concept_b": "SCG-044",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-021",
+   "concept_b": "SCG-022",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-021",
+   "concept_b": "SCG-024",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-021",
+   "concept_b": "SCG-028",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-021",
+   "concept_b": "SCG-045",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-021",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-022",
+   "concept_b": "SCG-023",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-022",
+   "concept_b": "SCG-030",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-022",
+   "concept_b": "SCG-034",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-022",
+   "concept_b": "SCG-035",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-022",
+   "concept_b": "SCG-045",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-022",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-023",
+   "concept_b": "SCG-024",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-023",
+   "concept_b": "SCG-025",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-023",
+   "concept_b": "SCG-027",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-023",
+   "concept_b": "SCG-030",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-023",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-024",
+   "concept_b": "SCG-025",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-024",
+   "concept_b": "SCG-045",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-025",
+   "concept_b": "SCG-027",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-025",
+   "concept_b": "SCG-041",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-025",
+   "concept_b": "SCG-042",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-025",
+   "concept_b": "SCG-043",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-025",
+   "concept_b": "SCG-045",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-026",
+   "concept_b": "SCG-027",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-026",
+   "concept_b": "SCG-034",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-027",
+   "concept_b": "SCG-034",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-027",
+   "concept_b": "SCG-035",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-027",
+   "concept_b": "SCG-046",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-028",
+   "concept_b": "SCG-029",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-028",
+   "concept_b": "SCG-033",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-028",
+   "concept_b": "SCG-041",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-028",
+   "concept_b": "SCG-042",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-028",
+   "concept_b": "SCG-044",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-029",
+   "concept_b": "SCG-030",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-029",
+   "concept_b": "SCG-032",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-029",
+   "concept_b": "SCG-033",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-029",
+   "concept_b": "SCG-035",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-030",
+   "concept_b": "SCG-031",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-030",
+   "concept_b": "SCG-035",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-031",
+   "concept_b": "SCG-032",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-031",
+   "concept_b": "SCG-033",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-031",
+   "concept_b": "SCG-034",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-031",
+   "concept_b": "SCG-049",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-032",
+   "concept_b": "SCG-033",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-032",
+   "concept_b": "SCG-034",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-033",
+   "concept_b": "SCG-034",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-034",
+   "concept_b": "SCG-035",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-034",
+   "concept_b": "SCG-037",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-034",
+   "concept_b": "SCG-046",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-035",
+   "concept_b": "SCG-041",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-035",
+   "concept_b": "SCG-045",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-035",
+   "concept_b": "SCG-046",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-036",
+   "concept_b": "SCG-037",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-036",
+   "concept_b": "SCG-039",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-036",
+   "concept_b": "SCG-041",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-036",
+   "concept_b": "SCG-043",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-036",
+   "concept_b": "SCG-047",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-037",
+   "concept_b": "SCG-039",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-037",
+   "concept_b": "SCG-041",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-037",
+   "concept_b": "SCG-042",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-037",
+   "concept_b": "SCG-043",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-037",
+   "concept_b": "SCG-044",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-039",
+   "concept_b": "SCG-047",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-041",
+   "concept_b": "SCG-042",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-041",
+   "concept_b": "SCG-043",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-041",
+   "concept_b": "SCG-044",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-041",
+   "concept_b": "SCG-045",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-041",
+   "concept_b": "SCG-046",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-041",
+   "concept_b": "SCG-049",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-042",
+   "concept_b": "SCG-043",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-042",
+   "concept_b": "SCG-044",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-043",
+   "concept_b": "SCG-045",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-045",
+   "concept_b": "SCG-046",
+   "recorded_by_a": true,
+   "recorded_by_b": true,
+   "reciprocal": true
+  },
+  {
+   "concept_a": "SCG-045",
+   "concept_b": "SCG-047",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-046",
+   "concept_b": "SCG-047",
+   "recorded_by_a": false,
+   "recorded_by_b": true,
+   "reciprocal": false
+  },
+  {
+   "concept_a": "SCG-047",
+   "concept_b": "SCG-049",
+   "recorded_by_a": true,
+   "recorded_by_b": false,
+   "reciprocal": false
+  }
+ ]
+}

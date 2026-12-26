@@ -1,0 +1,9 @@
+Please cite the edition. These files are complementary resources derived from it and have no separate DOI.
+
+Saleh, D. (2026). Social capital: A trilingual academic glossary (1st ed., Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25624668
+
+To cite a single entry: Saleh, D. (2026). Social capital (SCG-001). In Social capital: A trilingual academic glossary (1st ed., Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25624668
+
+To cite a figure: Saleh, D. (2026). Figure 1: Major traditions in social capital thinking. In Social capital: A trilingual academic glossary (1st ed., Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25624668
+
+Companion files: https://deenasaleh.com/resources/data/

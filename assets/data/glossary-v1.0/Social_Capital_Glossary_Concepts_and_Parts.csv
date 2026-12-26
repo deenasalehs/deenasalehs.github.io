@@ -1,0 +1,47 @@
+concept_id,slug,part_number,part_en,part_ar,part_tr,entry_url
+SCG-001,social-capital,1,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,https://deenasaleh.com/resources/glossary/social-capital/
+SCG-002,bonding-social-capital,1,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,https://deenasaleh.com/resources/glossary/bonding-social-capital/
+SCG-003,bridging-social-capital,1,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,https://deenasaleh.com/resources/glossary/bridging-social-capital/
+SCG-004,generalized-trust,2,Trust,الثقة,Güven,https://deenasaleh.com/resources/glossary/generalized-trust/
+SCG-005,institutional-trust,2,Trust,الثقة,Güven,https://deenasaleh.com/resources/glossary/institutional-trust/
+SCG-006,linking-social-capital,1,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,https://deenasaleh.com/resources/glossary/linking-social-capital/
+SCG-007,cognitive-social-capital,1,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,https://deenasaleh.com/resources/glossary/cognitive-social-capital/
+SCG-008,structural-social-capital,1,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,https://deenasaleh.com/resources/glossary/structural-social-capital/
+SCG-009,relational-social-capital,1,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,https://deenasaleh.com/resources/glossary/relational-social-capital/
+SCG-010,particularized-trust,2,Trust,الثقة,Güven,https://deenasaleh.com/resources/glossary/particularized-trust/
+SCG-011,interpersonal-trust,2,Trust,الثقة,Güven,https://deenasaleh.com/resources/glossary/interpersonal-trust/
+SCG-012,political-trust,2,Trust,الثقة,Güven,https://deenasaleh.com/resources/glossary/political-trust/
+SCG-013,ingroup-trust,2,Trust,الثقة,Güven,https://deenasaleh.com/resources/glossary/ingroup-trust/
+SCG-014,outgroup-trust,2,Trust,الثقة,Güven,https://deenasaleh.com/resources/glossary/outgroup-trust/
+SCG-015,trustworthiness,2,Trust,الثقة,Güven,https://deenasaleh.com/resources/glossary/trustworthiness/
+SCG-016,radius-of-trust,2,Trust,الثقة,Güven,https://deenasaleh.com/resources/glossary/radius-of-trust/
+SCG-017,social-networks,3,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,https://deenasaleh.com/resources/glossary/social-networks/
+SCG-018,strong-ties,3,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,https://deenasaleh.com/resources/glossary/strong-ties/
+SCG-019,weak-ties,3,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,https://deenasaleh.com/resources/glossary/weak-ties/
+SCG-020,reciprocity,4,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,https://deenasaleh.com/resources/glossary/reciprocity/
+SCG-021,individual-social-capital,1,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,https://deenasaleh.com/resources/glossary/individual-social-capital/
+SCG-022,collective-social-capital,1,Fundamental concepts,المفاهيم الأساسية,Temel kavramlar,https://deenasaleh.com/resources/glossary/collective-social-capital/
+SCG-023,network-density,3,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,https://deenasaleh.com/resources/glossary/network-density/
+SCG-024,network-diversity,3,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,https://deenasaleh.com/resources/glossary/network-diversity/
+SCG-025,structural-holes,3,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,https://deenasaleh.com/resources/glossary/structural-holes/
+SCG-026,social-embeddedness,3,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,https://deenasaleh.com/resources/glossary/social-embeddedness/
+SCG-027,network-closure,3,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,https://deenasaleh.com/resources/glossary/network-closure/
+SCG-028,social-support,3,Networks and social relationships,الشبكات والعلاقات الاجتماعية,Ağlar ve toplumsal ilişkiler,https://deenasaleh.com/resources/glossary/social-support/
+SCG-029,solidarity,4,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,https://deenasaleh.com/resources/glossary/solidarity/
+SCG-030,social-cohesion,4,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,https://deenasaleh.com/resources/glossary/social-cohesion/
+SCG-031,civic-participation,4,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,https://deenasaleh.com/resources/glossary/civic-participation/
+SCG-032,collective-action,4,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,https://deenasaleh.com/resources/glossary/collective-action/
+SCG-033,volunteering,4,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,https://deenasaleh.com/resources/glossary/volunteering/
+SCG-034,social-norms,4,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,https://deenasaleh.com/resources/glossary/social-norms/
+SCG-035,social-exclusion,4,Norms and collective action,المعايير والفعل الجماعي,Normlar ve kolektif eylem,https://deenasaleh.com/resources/glossary/social-exclusion/
+SCG-036,formal-institutions,5,Institutions,المؤسسات,Kurumlar,https://deenasaleh.com/resources/glossary/formal-institutions/
+SCG-037,informal-institutions,5,Institutions,المؤسسات,Kurumlar,https://deenasaleh.com/resources/glossary/informal-institutions/
+SCG-039,institutional-complementarity,5,Institutions,المؤسسات,Kurumlar,https://deenasaleh.com/resources/glossary/institutional-complementarity/
+SCG-041,wasta,6,Informal exchange and kinship,التبادل غير الرسمي والقرابة,Gayriresmî değişim ve akrabalık,https://deenasaleh.com/resources/glossary/wasta/
+SCG-042,patronage,6,Informal exchange and kinship,التبادل غير الرسمي والقرابة,Gayriresmî değişim ve akrabalık,https://deenasaleh.com/resources/glossary/patronage/
+SCG-043,clientelism,6,Informal exchange and kinship,التبادل غير الرسمي والقرابة,Gayriresmî değişim ve akrabalık,https://deenasaleh.com/resources/glossary/clientelism/
+SCG-044,kinship-networks,6,Informal exchange and kinship,التبادل غير الرسمي والقرابة,Gayriresmî değişim ve akrabalık,https://deenasaleh.com/resources/glossary/kinship-networks/
+SCG-045,social-capital-and-inequality,7,"Inequality, development and measurement",اللامساواة والتنمية والقياس,"Eşitsizlik, kalkınma ve ölçüm",https://deenasaleh.com/resources/glossary/social-capital-and-inequality/
+SCG-046,negative-social-capital,7,"Inequality, development and measurement",اللامساواة والتنمية والقياس,"Eşitsizlik, kalkınma ve ölçüm",https://deenasaleh.com/resources/glossary/negative-social-capital/
+SCG-047,social-capital-and-development,7,"Inequality, development and measurement",اللامساواة والتنمية والقياس,"Eşitsizlik, kalkınma ve ölçüm",https://deenasaleh.com/resources/glossary/social-capital-and-development/
+SCG-049,social-capital-measurement,7,"Inequality, development and measurement",اللامساواة والتنمية والقياس,"Eşitsizlik, kalkınma ve ölçüm",https://deenasaleh.com/resources/glossary/social-capital-measurement/

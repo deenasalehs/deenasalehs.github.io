@@ -1,0 +1,5266 @@
+{
+ "meta": {
+  "title": "Social Capital: A Trilingual Academic Glossary",
+  "edition": "First Edition",
+  "version": "1.0",
+  "publication_date": "2026-12-28",
+  "author": "Deena Saleh",
+  "orcid": "https://orcid.org/0000-0003-4628-4064",
+  "doi": "10.5281/zenodo.25624668",
+  "doi_url": "https://doi.org/10.5281/zenodo.25624668",
+  "record": "https://zenodo.org/records/25624668",
+  "website": "https://deenasaleh.com/resources/glossary/",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "recommended_citation": "Saleh, D. (2026). Social capital: A trilingual academic glossary (1st ed., Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25624668",
+  "languages": [
+   "en",
+   "ar",
+   "tr"
+  ],
+  "concepts": 46,
+  "references": 157,
+  "figures": 12,
+  "peer_review": "None",
+  "notice": "Complementary digital resource derived from the published First Edition, Version 1.0 of \"Social Capital: A Trilingual Academic Glossary\" (Dr. Deena Saleh, 2026, DOI 10.5281/zenodo.25624668). The edition has not been peer reviewed. Original editorial content is released under CC BY 4.0. Works listed in the bibliography remain the property of their authors and publishers.",
+  "reference_verification_notice": "Inclusion in the bibliography is not a statement that a work was verified in depth. The edition distinguishes three levels of checking: bibliographic verification, abstract level verification and substantive verification. It does not claim that all 157 references were verified substantively. The record of checking is private and is not reproduced.",
+  "data_layer": "Generated from the approved source of the published edition. No text was edited. Related-concept links are untyped \"see also\" entries recorded in the glossary.",
+  "data_layer_version": "1.0 (2026-12)"
+ },
+ "notice": "Inclusion in the bibliography is not a statement that a work was verified in depth. The edition distinguishes three levels of checking: bibliographic verification, abstract level verification and substantive verification. It does not claim that all 157 references were verified substantively. The record of checking is private and is not reproduced.",
+ "references": [
+  {
+   "id": "BIB-001",
+   "reference": "Abutayeh, A., & Khoshman, A. (2026). Wasta and the erosion of social bonds: Evidence from two universities in Southern Jordan. Social Sciences, 15(2), 140. https://doi.org/10.3390/socsci15020140",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Abutayeh, A.",
+    "Khoshman, A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2026",
+   "year_numeric": 2026,
+   "title": "Wasta and the erosion of social bonds: Evidence from two universities in Southern Jordan",
+   "container": "Social Sciences",
+   "volume": "15",
+   "issue": "2",
+   "pages": "140",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.3390/socsci15020140",
+   "doi_url": "https://doi.org/10.3390/socsci15020140",
+   "url": null,
+   "cited_in": [
+    "SCG-005",
+    "SCG-041"
+   ],
+   "parts": [
+    2,
+    6
+   ],
+   "bibtex_key": "abutayeh2026"
+  },
+  {
+   "id": "BIB-002",
+   "reference": "Abu Zummarová, A., & Kokaisl, P. (2024). Wasta: The culture of nepotism on the Arabian Peninsula (Version 1) [Preprint]. Qeios. https://doi.org/10.32388/5KU34P",
+   "type_group": "book_report_other",
+   "entry_type": "preprint",
+   "authors": [
+    "Abu Zummarová, A.",
+    "Kokaisl, P."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2024",
+   "year_numeric": 2024,
+   "title": "Wasta: The culture of nepotism on the Arabian Peninsula (Version 1) [Preprint]",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Qeios",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.32388/5KU34P",
+   "doi_url": "https://doi.org/10.32388/5KU34P",
+   "url": null,
+   "cited_in": [
+    "SCG-041"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "abuzummarova2024"
+  },
+  {
+   "id": "BIB-003",
+   "reference": "Abu Zummarová, A., & Kokaisl, P. (2026). Wasta and digital discourses across the Gulf region: Negotiating legitimacy and merit online. Anaquel de Estudios Árabes, 37(2), 285–295. https://doi.org/10.5209/anqe.104768",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Abu Zummarová, A.",
+    "Kokaisl, P."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2026",
+   "year_numeric": 2026,
+   "title": "Wasta and digital discourses across the Gulf region: Negotiating legitimacy and merit online",
+   "container": "Anaquel de Estudios Árabes",
+   "volume": "37",
+   "issue": "2",
+   "pages": "285–295",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.5209/anqe.104768",
+   "doi_url": "https://doi.org/10.5209/anqe.104768",
+   "url": null,
+   "cited_in": [
+    "SCG-041"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "abuzummarova2026"
+  },
+  {
+   "id": "BIB-004",
+   "reference": "Ada, S., & Ada, Ş. (2010). Örgütlerde zayıf bağların önemine ilişkin meta analitik bir çalışma [A meta analytic study on the importance of weak ties in organizations]. Balıkesir Üniversitesi Sosyal Bilimler Enstitüsü Dergisi, 13(23), 115–128.",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Ada, S.",
+    "Ada, Ş."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2010",
+   "year_numeric": 2010,
+   "title": "Örgütlerde zayıf bağların önemine ilişkin meta analitik bir çalışma [A meta analytic study on the importance of weak ties in organizations]",
+   "container": "Balıkesir Üniversitesi Sosyal Bilimler Enstitüsü Dergisi",
+   "volume": "13",
+   "issue": "23",
+   "pages": "115–128",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-019"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "ada2010"
+  },
+  {
+   "id": "BIB-005",
+   "reference": "Ali, S., & Weir, D. (2020). Wasta: Advancing a holistic model to bridge the micro-macro divide. Management and Organization Review, 16(3), 657–685. https://doi.org/10.1017/mor.2020.27",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Ali, S.",
+    "Weir, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2020",
+   "year_numeric": 2020,
+   "title": "Wasta: Advancing a holistic model to bridge the micro-macro divide",
+   "container": "Management and Organization Review",
+   "volume": "16",
+   "issue": "3",
+   "pages": "657–685",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/mor.2020.27",
+   "doi_url": "https://doi.org/10.1017/mor.2020.27",
+   "url": null,
+   "cited_in": [
+    "SCG-002",
+    "SCG-006",
+    "SCG-009",
+    "SCG-017",
+    "SCG-018",
+    "SCG-020",
+    "SCG-037",
+    "SCG-041"
+   ],
+   "parts": [
+    1,
+    3,
+    4,
+    5,
+    6
+   ],
+   "bibtex_key": "ali2020"
+  },
+  {
+   "id": "BIB-006",
+   "reference": "Alqaisiya, A. (2021). واقع رأس المال الاجتماعي ومحدداته في الوطن العربي [Social capital and its determinants in the Arab region]. Hikama, 1(2), 35–58. https://doi.org/10.31430/eumb8655",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Alqaisiya, A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2021",
+   "year_numeric": 2021,
+   "title": "واقع رأس المال الاجتماعي ومحدداته في الوطن العربي [Social capital and its determinants in the Arab region]",
+   "container": "Hikama",
+   "volume": "1",
+   "issue": "2",
+   "pages": "35–58",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.31430/eumb8655",
+   "doi_url": "https://doi.org/10.31430/eumb8655",
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-004",
+    "SCG-005",
+    "SCG-012",
+    "SCG-021",
+    "SCG-022"
+   ],
+   "parts": [
+    1,
+    2
+   ],
+   "bibtex_key": "alqaisiya2021"
+  },
+  {
+   "id": "BIB-007",
+   "reference": "Aoki, M. (2001). Toward a comparative institutional analysis. MIT Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Aoki, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2001",
+   "year_numeric": 2001,
+   "title": "Toward a comparative institutional analysis",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "MIT Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-039"
+   ],
+   "parts": [
+    5
+   ],
+   "bibtex_key": "aoki2001"
+  },
+  {
+   "id": "BIB-008",
+   "reference": "Bailey, D. C. (2012). Women and wasta: The use of focus groups for understanding social capital and Middle Eastern women. The Qualitative Report, 17(33), 1–18. https://nsuworks.nova.edu/tqr/vol17/iss33/1",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Bailey, D. C."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2012",
+   "year_numeric": 2012,
+   "title": "Women and wasta: The use of focus groups for understanding social capital and Middle Eastern women",
+   "container": "The Qualitative Report",
+   "volume": "17",
+   "issue": "33",
+   "pages": "1–18",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": "https://nsuworks.nova.edu/tqr/vol17/iss33/1",
+   "cited_in": [
+    "SCG-041",
+    "SCG-045"
+   ],
+   "parts": [
+    6,
+    7
+   ],
+   "bibtex_key": "bailey2012"
+  },
+  {
+   "id": "BIB-009",
+   "reference": "Barnett, A., Yandle, B., & Naufal, G. (2013). Regulation, trust, and cronyism in Middle Eastern societies: The simple economics of “wasta”. Journal of Behavioral and Experimental Economics (formerly The Journal of Socio-Economics), 44, 41–46.",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Barnett, A.",
+    "Yandle, B.",
+    "Naufal, G."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2013",
+   "year_numeric": 2013,
+   "title": "Regulation, trust, and cronyism in Middle Eastern societies: The simple economics of “wasta”",
+   "container": "Journal of Behavioral and Experimental Economics (formerly The Journal of Socio-Economics)",
+   "volume": "44",
+   "issue": null,
+   "pages": "41–46",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-002"
+   ],
+   "parts": [
+    1
+   ],
+   "bibtex_key": "barnett2013"
+  },
+  {
+   "id": "BIB-010",
+   "reference": "Beinin, J., & Vairel, F. (Eds.). (2013). Social movements, mobilization, and contestation in the Middle East and North Africa (2nd ed.). Stanford University Press. https://doi.org/10.1515/9780804788038",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Beinin, J.",
+    "Vairel, F."
+   ],
+   "editors_in_author_position": true,
+   "corporate_author": null,
+   "year": "2013",
+   "year_numeric": 2013,
+   "title": "Social movements, mobilization, and contestation in the Middle East and North Africa (2nd ed.)",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Stanford University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1515/9780804788038",
+   "doi_url": "https://doi.org/10.1515/9780804788038",
+   "url": null,
+   "cited_in": [
+    "SCG-032"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "beinin2013"
+  },
+  {
+   "id": "BIB-011",
+   "reference": "Bicchieri, C. (2006). The grammar of society: The nature and dynamics of social norms. Cambridge University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Bicchieri, C."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2006",
+   "year_numeric": 2006,
+   "title": "The grammar of society: The nature and dynamics of social norms",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-034"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "bicchieri2006"
+  },
+  {
+   "id": "BIB-012",
+   "reference": "Blaydes, L. (2011). Elections and distributive politics in Mubarak's Egypt. Cambridge University Press. https://doi.org/10.1017/CBO9780511976469",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Blaydes, L."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2011",
+   "year_numeric": 2011,
+   "title": "Elections and distributive politics in Mubarak's Egypt",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/CBO9780511976469",
+   "doi_url": "https://doi.org/10.1017/CBO9780511976469",
+   "url": null,
+   "cited_in": [
+    "SCG-043"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "blaydes2011"
+  },
+  {
+   "id": "BIB-013",
+   "reference": "Borgatti, S. P., Mehra, A., Brass, D. J., & Labianca, G. (2009). Network analysis in the social sciences. Science, 323(5916), 892–895. https://doi.org/10.1126/science.1165821",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Borgatti, S. P.",
+    "Mehra, A.",
+    "Brass, D. J.",
+    "Labianca, G."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2009",
+   "year_numeric": 2009,
+   "title": "Network analysis in the social sciences",
+   "container": "Science",
+   "volume": "323",
+   "issue": "5916",
+   "pages": "892–895",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1126/science.1165821",
+   "doi_url": "https://doi.org/10.1126/science.1165821",
+   "url": null,
+   "cited_in": [
+    "SCG-017",
+    "SCG-023"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "borgatti2009"
+  },
+  {
+   "id": "BIB-014",
+   "reference": "Bourdieu, P. (1986). The forms of capital. In J. Richardson (Ed.), Handbook of Theory and Research for the Sociology of Education (pp. 241–258). Greenwood Press.",
+   "type_group": "book_chapter",
+   "entry_type": "chapter",
+   "authors": [
+    "Bourdieu, P."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1986",
+   "year_numeric": 1986,
+   "title": "The forms of capital",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": "pp. 241–258",
+   "publisher": "Greenwood Press",
+   "book_title": "Handbook of Theory and Research for the Sociology of Education",
+   "book_editors": "J. Richardson",
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-021",
+    "SCG-045"
+   ],
+   "parts": [
+    1,
+    7
+   ],
+   "bibtex_key": "bourdieu1986"
+  },
+  {
+   "id": "BIB-015",
+   "reference": "Brewer, M. B. (1999). The psychology of prejudice: Ingroup love and outgroup hate? Journal of Social Issues, 55(3), 429–444. https://doi.org/10.1111/0022-4537.00126",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Brewer, M. B."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1999",
+   "year_numeric": 1999,
+   "title": "The psychology of prejudice: Ingroup love and outgroup hate?",
+   "container": "Journal of Social Issues",
+   "volume": "55",
+   "issue": "3",
+   "pages": "429–444",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1111/0022-4537.00126",
+   "doi_url": "https://doi.org/10.1111/0022-4537.00126",
+   "url": null,
+   "cited_in": [
+    "SCG-013",
+    "SCG-014"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "brewer1999"
+  },
+  {
+   "id": "BIB-016",
+   "reference": "Brixi, H., Lust, E., & Woolcock, M. (2015). Trust, voice, and incentives: Learning from local success stories in service delivery in the Middle East and North Africa. World Bank.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Brixi, H.",
+    "Lust, E.",
+    "Woolcock, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2015",
+   "year_numeric": 2015,
+   "title": "Trust, voice, and incentives: Learning from local success stories in service delivery in the Middle East and North Africa",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "World Bank",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-005",
+    "SCG-015"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "brixi2015"
+  },
+  {
+   "id": "BIB-017",
+   "reference": "Burt, R. S. (1984). Network items and the General Social Survey. Social Networks, 6(4), 293–339. https://doi.org/10.1016/0378-8733(84)90007-8",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Burt, R. S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1984",
+   "year_numeric": 1984,
+   "title": "Network items and the General Social Survey",
+   "container": "Social Networks",
+   "volume": "6",
+   "issue": "4",
+   "pages": "293–339",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1016/0378-8733(84)90007-8",
+   "doi_url": "https://doi.org/10.1016/0378-8733(84)90007-8",
+   "url": null,
+   "cited_in": [
+    "SCG-049"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "burt1984"
+  },
+  {
+   "id": "BIB-018",
+   "reference": "Burt, R. S. (1992). The social structure of competition. In N. Nohria & R. G. Eccles (Eds.), Networks and organizations: Structure, form, and action (pp. 57–91). Harvard Business School Press.",
+   "type_group": "book_chapter",
+   "entry_type": "chapter",
+   "authors": [
+    "Burt, R. S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1992",
+   "year_numeric": 1992,
+   "title": "The social structure of competition",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": "pp. 57–91",
+   "publisher": "Harvard Business School Press",
+   "book_title": "Networks and organizations: Structure, form, and action",
+   "book_editors": "N. Nohria & R. G. Eccles",
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-003",
+    "SCG-008",
+    "SCG-019",
+    "SCG-023",
+    "SCG-025"
+   ],
+   "parts": [
+    1,
+    3
+   ],
+   "bibtex_key": "burt1992"
+  },
+  {
+   "id": "BIB-019",
+   "reference": "Burt, R. S. (2000). The network structure of social capital. Research in Organizational Behavior, 22, 345–423.",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Burt, R. S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "The network structure of social capital",
+   "container": "Research in Organizational Behavior",
+   "volume": "22",
+   "issue": null,
+   "pages": "345–423",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-008",
+    "SCG-025",
+    "SCG-027"
+   ],
+   "parts": [
+    1,
+    3
+   ],
+   "bibtex_key": "burt2000"
+  },
+  {
+   "id": "BIB-020",
+   "reference": "Burt, R. S. (2004). Structural holes and good ideas. American Journal of Sociology, 110(2), 349–399. https://doi.org/10.1086/421787",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Burt, R. S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2004",
+   "year_numeric": 2004,
+   "title": "Structural holes and good ideas",
+   "container": "American Journal of Sociology",
+   "volume": "110",
+   "issue": "2",
+   "pages": "349–399",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1086/421787",
+   "doi_url": "https://doi.org/10.1086/421787",
+   "url": null,
+   "cited_in": [
+    "SCG-025"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "burt2004"
+  },
+  {
+   "id": "BIB-021",
+   "reference": "Cammett, M. (2014). Compassionate communalism: Welfare and sectarianism in Lebanon. Cornell University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Cammett, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2014",
+   "year_numeric": 2014,
+   "title": "Compassionate communalism: Welfare and sectarianism in Lebanon",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cornell University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-002",
+    "SCG-003",
+    "SCG-014",
+    "SCG-017",
+    "SCG-020",
+    "SCG-022",
+    "SCG-024",
+    "SCG-028",
+    "SCG-030"
+   ],
+   "parts": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "bibtex_key": "cammett2014"
+  },
+  {
+   "id": "BIB-022",
+   "reference": "Cammett, M., & MacLean, L. M. (2011). Introduction: The political consequences of non-state social welfare in the Global South. Studies in Comparative International Development, 46(1), 1–21. https://doi.org/10.1007/s12116-010-9083-7",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Cammett, M.",
+    "MacLean, L. M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2011",
+   "year_numeric": 2011,
+   "title": "Introduction: The political consequences of non-state social welfare in the Global South",
+   "container": "Studies in Comparative International Development",
+   "volume": "46",
+   "issue": "1",
+   "pages": "1–21",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1007/s12116-010-9083-7",
+   "doi_url": "https://doi.org/10.1007/s12116-010-9083-7",
+   "url": null,
+   "cited_in": [
+    "SCG-047"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "cammett2011"
+  },
+  {
+   "id": "BIB-023",
+   "reference": "Chan, J., To, H.-P., & Chan, E. (2006). Reconsidering social cohesion: Developing a definition and analytical framework for empirical research. Social Indicators Research, 75(2), 273–302. https://doi.org/10.1007/s11205-005-2118-1",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Chan, J.",
+    "To, H.-P.",
+    "Chan, E."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2006",
+   "year_numeric": 2006,
+   "title": "Reconsidering social cohesion: Developing a definition and analytical framework for empirical research",
+   "container": "Social Indicators Research",
+   "volume": "75",
+   "issue": "2",
+   "pages": "273–302",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1007/s11205-005-2118-1",
+   "doi_url": "https://doi.org/10.1007/s11205-005-2118-1",
+   "url": null,
+   "cited_in": [
+    "SCG-030"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "chan2006"
+  },
+  {
+   "id": "BIB-024",
+   "reference": "Cialdini, R. B., Reno, R. R., & Kallgren, C. A. (1990). A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places. Journal of Personality and Social Psychology, 58(6), 1015–1026. https://doi.org/10.1037/0022-3514.58.6.1015",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Cialdini, R. B.",
+    "Reno, R. R.",
+    "Kallgren, C. A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1990",
+   "year_numeric": 1990,
+   "title": "A focus theory of normative conduct: Recycling the concept of norms to reduce littering in public places",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "58",
+   "issue": "6",
+   "pages": "1015–1026",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1037/0022-3514.58.6.1015",
+   "doi_url": "https://doi.org/10.1037/0022-3514.58.6.1015",
+   "url": null,
+   "cited_in": [
+    "SCG-034"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "cialdini1990"
+  },
+  {
+   "id": "BIB-025",
+   "reference": "Citrin, J., & Stoker, L. (2018). Political trust in a cynical age. Annual Review of Political Science, 21, 49–70. https://doi.org/10.1146/annurev-polisci-050316-092550",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Citrin, J.",
+    "Stoker, L."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2018",
+   "year_numeric": 2018,
+   "title": "Political trust in a cynical age",
+   "container": "Annual Review of Political Science",
+   "volume": "21",
+   "issue": null,
+   "pages": "49–70",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev-polisci-050316-092550",
+   "doi_url": "https://doi.org/10.1146/annurev-polisci-050316-092550",
+   "url": null,
+   "cited_in": [
+    "SCG-005",
+    "SCG-012"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "citrin2018"
+  },
+  {
+   "id": "BIB-026",
+   "reference": "Cohen, S., & Wills, T. A. (1985). Stress, social support, and the buffering hypothesis. Psychological Bulletin, 98(2), 310–357. https://doi.org/10.1037/0033-2909.98.2.310",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Cohen, S.",
+    "Wills, T. A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1985",
+   "year_numeric": 1985,
+   "title": "Stress, social support, and the buffering hypothesis",
+   "container": "Psychological Bulletin",
+   "volume": "98",
+   "issue": "2",
+   "pages": "310–357",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1037/0033-2909.98.2.310",
+   "doi_url": "https://doi.org/10.1037/0033-2909.98.2.310",
+   "url": null,
+   "cited_in": [
+    "SCG-028"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "cohen1985"
+  },
+  {
+   "id": "BIB-027",
+   "reference": "Coleman, J. S. (1988). Social capital in the creation of human capital. American Journal of Sociology, 94(Supplement), S95–S120. https://doi.org/10.1086/228943",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Coleman, J. S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1988",
+   "year_numeric": 1988,
+   "title": "Social capital in the creation of human capital",
+   "container": "American Journal of Sociology",
+   "volume": "94",
+   "issue": "Supplement",
+   "pages": "S95–S120",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1086/228943",
+   "doi_url": "https://doi.org/10.1086/228943",
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-008",
+    "SCG-020",
+    "SCG-021",
+    "SCG-022",
+    "SCG-023",
+    "SCG-027"
+   ],
+   "parts": [
+    1,
+    3,
+    4
+   ],
+   "bibtex_key": "coleman1988"
+  },
+  {
+   "id": "BIB-028",
+   "reference": "Coleman, J. S. (1990). Foundations of social theory. Belknap Press of Harvard University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Coleman, J. S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1990",
+   "year_numeric": 1990,
+   "title": "Foundations of social theory",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Belknap Press of Harvard University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-027",
+    "SCG-034"
+   ],
+   "parts": [
+    3,
+    4
+   ],
+   "bibtex_key": "coleman1990"
+  },
+  {
+   "id": "BIB-029",
+   "reference": "Colquitt, J. A., Scott, B. A., & LePine, J. A. (2007). Trust, trustworthiness, and trust propensity: A meta-analytic test of their unique relationships with risk taking and job performance. Journal of Applied Psychology, 92(4), 909–927. https://doi.org/10.1037/0021-9010.92.4.909",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Colquitt, J. A.",
+    "Scott, B. A.",
+    "LePine, J. A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2007",
+   "year_numeric": 2007,
+   "title": "Trust, trustworthiness, and trust propensity: A meta-analytic test of their unique relationships with risk taking and job performance",
+   "container": "Journal of Applied Psychology",
+   "volume": "92",
+   "issue": "4",
+   "pages": "909–927",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1037/0021-9010.92.4.909",
+   "doi_url": "https://doi.org/10.1037/0021-9010.92.4.909",
+   "url": null,
+   "cited_in": [
+    "SCG-015"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "colquitt2007"
+  },
+  {
+   "id": "BIB-030",
+   "reference": "Cunningham, R. B., & Sarayrah, Y. K. (1993). Wasta: The hidden force in Middle Eastern society. Praeger.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Cunningham, R. B.",
+    "Sarayrah, Y. K."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1993",
+   "year_numeric": 1993,
+   "title": "Wasta: The hidden force in Middle Eastern society",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Praeger",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-041"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "cunningham1993"
+  },
+  {
+   "id": "BIB-031",
+   "reference": "Darling, L. T. (2007). Social cohesion (‘Asabiyya) and justice in the late medieval Middle East. Comparative Studies in Society and History, 49(2), 329–357.",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Darling, L. T."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2007",
+   "year_numeric": 2007,
+   "title": "Social cohesion (‘Asabiyya) and justice in the late medieval Middle East",
+   "container": "Comparative Studies in Society and History",
+   "volume": "49",
+   "issue": "2",
+   "pages": "329–357",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-007",
+    "SCG-029"
+   ],
+   "parts": [
+    1,
+    4
+   ],
+   "bibtex_key": "darling2007"
+  },
+  {
+   "id": "BIB-032",
+   "reference": "Davidov, E., Meuleman, B., Cieciuch, J., Schmidt, P., & Billiet, J. (2014). Measurement equivalence in cross-national research. Annual Review of Sociology, 40, 55–75. https://doi.org/10.1146/annurev-soc-071913-043137",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Davidov, E.",
+    "Meuleman, B.",
+    "Cieciuch, J.",
+    "Schmidt, P.",
+    "Billiet, J."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2014",
+   "year_numeric": 2014,
+   "title": "Measurement equivalence in cross-national research",
+   "container": "Annual Review of Sociology",
+   "volume": "40",
+   "issue": null,
+   "pages": "55–75",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev-soc-071913-043137",
+   "doi_url": "https://doi.org/10.1146/annurev-soc-071913-043137",
+   "url": null,
+   "cited_in": [
+    "SCG-049"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "davidov2014"
+  },
+  {
+   "id": "BIB-033",
+   "reference": "Delhey, J., & Newton, K. (2005). Predicting cross-national levels of social trust: Global pattern or Nordic exceptionalism? European Sociological Review, 21(4), 311–327. https://doi.org/10.1093/esr/jci022",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Delhey, J.",
+    "Newton, K."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2005",
+   "year_numeric": 2005,
+   "title": "Predicting cross-national levels of social trust: Global pattern or Nordic exceptionalism?",
+   "container": "European Sociological Review",
+   "volume": "21",
+   "issue": "4",
+   "pages": "311–327",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1093/esr/jci022",
+   "doi_url": "https://doi.org/10.1093/esr/jci022",
+   "url": null,
+   "cited_in": [
+    "SCG-016"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "delhey2005"
+  },
+  {
+   "id": "BIB-034",
+   "reference": "Delhey, J., Newton, K., & Welzel, C. (2011). How general is trust in most people? Solving the radius of trust problem. American Sociological Review, 76(5), 786–807. https://doi.org/10.1177/0003122411420817",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Delhey, J.",
+    "Newton, K.",
+    "Welzel, C."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2011",
+   "year_numeric": 2011,
+   "title": "How general is trust in most people?",
+   "container": "Solving the radius of trust problem. American Sociological Review",
+   "volume": "76",
+   "issue": "5",
+   "pages": "786–807",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1177/0003122411420817",
+   "doi_url": "https://doi.org/10.1177/0003122411420817",
+   "url": null,
+   "cited_in": [
+    "SCG-002",
+    "SCG-003",
+    "SCG-004",
+    "SCG-010",
+    "SCG-011",
+    "SCG-013",
+    "SCG-014",
+    "SCG-016"
+   ],
+   "parts": [
+    1,
+    2
+   ],
+   "bibtex_key": "delhey2011"
+  },
+  {
+   "id": "BIB-035",
+   "reference": "Diwan, I., Keefer, P., & Schiffbauer, M. (2016). Pyramid capitalism: Cronyism, regulation, and firm productivity in Egypt. IDB Working Paper Series No. IDB-WP-739. Inter-American Development Bank. https://doi.org/10.18235/0011766",
+   "type_group": "book_report_other",
+   "entry_type": "report",
+   "authors": [
+    "Diwan, I.",
+    "Keefer, P.",
+    "Schiffbauer, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2016",
+   "year_numeric": 2016,
+   "title": "Pyramid capitalism: Cronyism, regulation, and firm productivity in Egypt",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "IDB Working Paper Series No. IDB-WP-739. Inter-American Development Bank",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.18235/0011766",
+   "doi_url": "https://doi.org/10.18235/0011766",
+   "url": null,
+   "cited_in": [
+    "SCG-006",
+    "SCG-036",
+    "SCG-045"
+   ],
+   "parts": [
+    1,
+    5,
+    7
+   ],
+   "bibtex_key": "diwan2016"
+  },
+  {
+   "id": "BIB-036",
+   "reference": "Durkheim, E. (1984). The division of labour in society (W. D. Halls, Trans.). Free Press. (Original work published 1893)",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Durkheim, E."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1984",
+   "year_numeric": 1984,
+   "title": "The division of labour in society (W. D. Halls, Trans.)",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Free Press. (Original work published 1893)",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-029",
+    "SCG-030"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "durkheim1984"
+  },
+  {
+   "id": "BIB-037",
+   "reference": "Durlauf, S. N., & Fafchamps, M. (2005). Social capital. In P. Aghion & S. N. Durlauf (Eds.), Handbook of Economic Growth (Vol. 1B, pp. 1639–1699). Elsevier.",
+   "type_group": "book_chapter",
+   "entry_type": "chapter",
+   "authors": [
+    "Durlauf, S. N.",
+    "Fafchamps, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2005",
+   "year_numeric": 2005,
+   "title": "Social capital",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": "Vol. 1B, pp. 1639–1699",
+   "publisher": "Elsevier",
+   "book_title": "Handbook of Economic Growth",
+   "book_editors": "P. Aghion & S. N. Durlauf",
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-022",
+    "SCG-047"
+   ],
+   "parts": [
+    1,
+    7
+   ],
+   "bibtex_key": "durlauf2005"
+  },
+  {
+   "id": "BIB-038",
+   "reference": "Easton, D. (1975). A re-assessment of the concept of political support. British Journal of Political Science, 5(4), 435–457. https://doi.org/10.1017/S0007123400008309",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Easton, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1975",
+   "year_numeric": 1975,
+   "title": "A re-assessment of the concept of political support",
+   "container": "British Journal of Political Science",
+   "volume": "5",
+   "issue": "4",
+   "pages": "435–457",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/S0007123400008309",
+   "doi_url": "https://doi.org/10.1017/S0007123400008309",
+   "url": null,
+   "cited_in": [
+    "SCG-012"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "easton1975"
+  },
+  {
+   "id": "BIB-039",
+   "reference": "Eisenstadt, S. N., & Roniger, L. (1984). Patrons, clients and friends: Interpersonal relations and the structure of trust in society. Cambridge University Press. https://doi.org/10.1017/CBO9780511557743",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Eisenstadt, S. N.",
+    "Roniger, L."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1984",
+   "year_numeric": 1984,
+   "title": "Patrons, clients and friends: Interpersonal relations and the structure of trust in society",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/CBO9780511557743",
+   "doi_url": "https://doi.org/10.1017/CBO9780511557743",
+   "url": null,
+   "cited_in": [
+    "SCG-042"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "eisenstadt1984"
+  },
+  {
+   "id": "BIB-040",
+   "reference": "Eissa, A. M., & Eliwa, Y. (2021). The effect of political connections on firm performance: Evidence from Egypt. Asian Review of Accounting, 29(3), 362–382. https://doi.org/10.1108/ARA-05-2020-0064",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Eissa, A. M.",
+    "Eliwa, Y."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2021",
+   "year_numeric": 2021,
+   "title": "The effect of political connections on firm performance: Evidence from Egypt",
+   "container": "Asian Review of Accounting",
+   "volume": "29",
+   "issue": "3",
+   "pages": "362–382",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1108/ARA-05-2020-0064",
+   "doi_url": "https://doi.org/10.1108/ARA-05-2020-0064",
+   "url": null,
+   "cited_in": [
+    "SCG-006"
+   ],
+   "parts": [
+    1
+   ],
+   "bibtex_key": "eissa2021"
+  },
+  {
+   "id": "BIB-041",
+   "reference": "Eker, D., & Arkar, H. (1995). Perceived social support: Psychometric properties of the MSPSS in normal and pathological groups in a developing country. Social Psychiatry and Psychiatric Epidemiology, 30(3), 121–126. https://doi.org/10.1007/BF00802040",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Eker, D.",
+    "Arkar, H."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1995",
+   "year_numeric": 1995,
+   "title": "Perceived social support: Psychometric properties of the MSPSS in normal and pathological groups in a developing country",
+   "container": "Social Psychiatry and Psychiatric Epidemiology",
+   "volume": "30",
+   "issue": "3",
+   "pages": "121–126",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1007/BF00802040",
+   "doi_url": "https://doi.org/10.1007/BF00802040",
+   "url": null,
+   "cited_in": [
+    "SCG-028"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "eker1995"
+  },
+  {
+   "id": "BIB-042",
+   "reference": "Elsaher, I. A. (2024). WASTA in Arab societies: Optimizing or worsening quality of life? The role of religiosity. Societies, 14(7), 101. https://doi.org/10.3390/soc14070101",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Elsaher, I. A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2024",
+   "year_numeric": 2024,
+   "title": "WASTA in Arab societies: Optimizing or worsening quality of life?",
+   "container": "The role of religiosity. Societies",
+   "volume": "14",
+   "issue": "7",
+   "pages": "101",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.3390/soc14070101",
+   "doi_url": "https://doi.org/10.3390/soc14070101",
+   "url": null,
+   "cited_in": [
+    "SCG-041"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "elsaher2024"
+  },
+  {
+   "id": "BIB-043",
+   "reference": "Fine, B. (2001). Social capital versus social theory: Political economy and social science at the turn of the millennium. Routledge. https://doi.org/10.4324/9780203470787",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Fine, B."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2001",
+   "year_numeric": 2001,
+   "title": "Social capital versus social theory: Political economy and social science at the turn of the millennium",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Routledge",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.4324/9780203470787",
+   "doi_url": "https://doi.org/10.4324/9780203470787",
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-022",
+    "SCG-045",
+    "SCG-046"
+   ],
+   "parts": [
+    1,
+    7
+   ],
+   "bibtex_key": "fine2001"
+  },
+  {
+   "id": "BIB-044",
+   "reference": "Fukuyama, F. (1995). Trust: The social virtues and the creation of prosperity. Free Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Fukuyama, F."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1995",
+   "year_numeric": 1995,
+   "title": "Trust: The social virtues and the creation of prosperity",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Free Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-010",
+    "SCG-016"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "fukuyama1995"
+  },
+  {
+   "id": "BIB-045",
+   "reference": "Fukuyama, F. (2000). Social capital and civil society (IMF Working Paper No. 2000/074). International Monetary Fund.",
+   "type_group": "book_report_other",
+   "entry_type": "report",
+   "authors": [
+    "Fukuyama, F."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "Social capital and civil society (IMF Working Paper No. 2000/074)",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "International Monetary Fund",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-016"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "fukuyama2000"
+  },
+  {
+   "id": "BIB-046",
+   "reference": "Glaeser, E. L., Laibson, D. I., Scheinkman, J. A., & Soutter, C. L. (2000). Measuring trust. Quarterly Journal of Economics, 115(3), 811–846. https://doi.org/10.1162/003355300554926",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Glaeser, E. L.",
+    "Laibson, D. I.",
+    "Scheinkman, J. A.",
+    "Soutter, C. L."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "Measuring trust",
+   "container": "Quarterly Journal of Economics",
+   "volume": "115",
+   "issue": "3",
+   "pages": "811–846",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1162/003355300554926",
+   "doi_url": "https://doi.org/10.1162/003355300554926",
+   "url": null,
+   "cited_in": [
+    "SCG-011",
+    "SCG-015"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "glaeser2000"
+  },
+  {
+   "id": "BIB-047",
+   "reference": "Gouldner, A. W. (1960). The norm of reciprocity: A preliminary statement. American Sociological Review, 25(2), 161–178. https://doi.org/10.2307/2092623",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Gouldner, A. W."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1960",
+   "year_numeric": 1960,
+   "title": "The norm of reciprocity: A preliminary statement",
+   "container": "American Sociological Review",
+   "volume": "25",
+   "issue": "2",
+   "pages": "161–178",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.2307/2092623",
+   "doi_url": "https://doi.org/10.2307/2092623",
+   "url": null,
+   "cited_in": [
+    "SCG-020",
+    "SCG-029"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "gouldner1960"
+  },
+  {
+   "id": "BIB-048",
+   "reference": "Granovetter, M. (1983). The strength of weak ties: A network theory revisited. Sociological Theory, 1, 201–233. https://doi.org/10.2307/202051",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Granovetter, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1983",
+   "year_numeric": 1983,
+   "title": "The strength of weak ties: A network theory revisited",
+   "container": "Sociological Theory",
+   "volume": "1",
+   "issue": null,
+   "pages": "201–233",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.2307/202051",
+   "doi_url": "https://doi.org/10.2307/202051",
+   "url": null,
+   "cited_in": [
+    "SCG-018",
+    "SCG-019"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "granovetter1983"
+  },
+  {
+   "id": "BIB-049",
+   "reference": "Granovetter, M. (1985). Economic action and social structure: The problem of embeddedness. American Journal of Sociology, 91(3), 481–510. https://doi.org/10.1086/228311",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Granovetter, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1985",
+   "year_numeric": 1985,
+   "title": "Economic action and social structure: The problem of embeddedness",
+   "container": "American Journal of Sociology",
+   "volume": "91",
+   "issue": "3",
+   "pages": "481–510",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1086/228311",
+   "doi_url": "https://doi.org/10.1086/228311",
+   "url": null,
+   "cited_in": [
+    "SCG-009",
+    "SCG-017",
+    "SCG-026"
+   ],
+   "parts": [
+    1,
+    3
+   ],
+   "bibtex_key": "granovetter1985"
+  },
+  {
+   "id": "BIB-050",
+   "reference": "Granovetter, M. S. (1973). The strength of weak ties. American Journal of Sociology, 78(6), 1360–1380. https://doi.org/10.1086/225469",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Granovetter, M. S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1973",
+   "year_numeric": 1973,
+   "title": "The strength of weak ties",
+   "container": "American Journal of Sociology",
+   "volume": "78",
+   "issue": "6",
+   "pages": "1360–1380",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1086/225469",
+   "doi_url": "https://doi.org/10.1086/225469",
+   "url": null,
+   "cited_in": [
+    "SCG-002",
+    "SCG-003",
+    "SCG-013",
+    "SCG-018",
+    "SCG-019",
+    "SCG-023",
+    "SCG-024",
+    "SCG-025"
+   ],
+   "parts": [
+    1,
+    2,
+    3
+   ],
+   "bibtex_key": "granovetter1973"
+  },
+  {
+   "id": "BIB-051",
+   "reference": "Grootaert, C., Narayan, D., Nyhan Jones, V., & Woolcock, M. (2004). Measuring social capital: An integrated questionnaire. World Bank Working Paper No. 18. World Bank.",
+   "type_group": "book_report_other",
+   "entry_type": "report",
+   "authors": [
+    "Grootaert, C.",
+    "Narayan, D.",
+    "Nyhan Jones, V.",
+    "Woolcock, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2004",
+   "year_numeric": 2004,
+   "title": "Measuring social capital: An integrated questionnaire",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "World Bank Working Paper No. 18. World Bank",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-007",
+    "SCG-049"
+   ],
+   "parts": [
+    1,
+    7
+   ],
+   "bibtex_key": "grootaert2004"
+  },
+  {
+   "id": "BIB-052",
+   "reference": "Haerpfer, C., Inglehart, R., Moreno, A., Welzel, C., Kizilova, K., Diez Medrano, J., Lagos, M., Norris, P., Ponarin, E., & Puranen, B. (Eds.). (2022). World Values Survey: Round seven – Country-pooled datafile version 6.0 [Data set]. JD Systems Institute and WVSA Secretariat. https://doi.org/10.14281/18241.24",
+   "type_group": "book_report_other",
+   "entry_type": "dataset",
+   "authors": [
+    "Haerpfer, C.",
+    "Inglehart, R.",
+    "Moreno, A.",
+    "Welzel, C.",
+    "Kizilova, K.",
+    "Diez Medrano, J.",
+    "Lagos, M.",
+    "Norris, P.",
+    "Ponarin, E.",
+    "Puranen, B."
+   ],
+   "editors_in_author_position": true,
+   "corporate_author": null,
+   "year": "2022",
+   "year_numeric": 2022,
+   "title": "World Values Survey: Round seven – Country-pooled datafile version 6.0 [Data set]",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "JD Systems Institute and WVSA Secretariat",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.14281/18241.24",
+   "doi_url": "https://doi.org/10.14281/18241.24",
+   "url": null,
+   "cited_in": [
+    "SCG-049"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "haerpfer2022"
+  },
+  {
+   "id": "BIB-053",
+   "reference": "Hall, P. A., & Soskice, D. (Eds.). (2001). Varieties of capitalism: The institutional foundations of comparative advantage. Oxford University Press. https://doi.org/10.1093/0199247757.001.0001",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Hall, P. A.",
+    "Soskice, D."
+   ],
+   "editors_in_author_position": true,
+   "corporate_author": null,
+   "year": "2001",
+   "year_numeric": 2001,
+   "title": "Varieties of capitalism: The institutional foundations of comparative advantage",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Oxford University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1093/0199247757.001.0001",
+   "doi_url": "https://doi.org/10.1093/0199247757.001.0001",
+   "url": null,
+   "cited_in": [
+    "SCG-039"
+   ],
+   "parts": [
+    5
+   ],
+   "bibtex_key": "hall2001"
+  },
+  {
+   "id": "BIB-054",
+   "reference": "Hardin, R. (2002). Trust and Trustworthiness. Russell Sage Foundation.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Hardin, R."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2002",
+   "year_numeric": 2002,
+   "title": "Trust and Trustworthiness",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Russell Sage Foundation",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-015"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "hardin2002"
+  },
+  {
+   "id": "BIB-055",
+   "reference": "Helmke, G., & Levitsky, S. (2004). Informal institutions and comparative politics: A research agenda. Perspectives on Politics, 2(4), 725–740. https://doi.org/10.1017/S1537592704040472",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Helmke, G.",
+    "Levitsky, S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2004",
+   "year_numeric": 2004,
+   "title": "Informal institutions and comparative politics: A research agenda",
+   "container": "Perspectives on Politics",
+   "volume": "2",
+   "issue": "4",
+   "pages": "725–740",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/S1537592704040472",
+   "doi_url": "https://doi.org/10.1017/S1537592704040472",
+   "url": null,
+   "cited_in": [
+    "SCG-036",
+    "SCG-037",
+    "SCG-039"
+   ],
+   "parts": [
+    5
+   ],
+   "bibtex_key": "helmke2004"
+  },
+  {
+   "id": "BIB-056",
+   "reference": "Hetherington, M. J. (1998). The political relevance of political trust. American Political Science Review, 92(4), 791–808. https://doi.org/10.2307/2586304",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Hetherington, M. J."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1998",
+   "year_numeric": 1998,
+   "title": "The political relevance of political trust",
+   "container": "American Political Science Review",
+   "volume": "92",
+   "issue": "4",
+   "pages": "791–808",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.2307/2586304",
+   "doi_url": "https://doi.org/10.2307/2586304",
+   "url": null,
+   "cited_in": [
+    "SCG-012"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "hetherington1998"
+  },
+  {
+   "id": "BIB-057",
+   "reference": "Hicken, A. (2011). Clientelism. Annual Review of Political Science, 14, 289–310. https://doi.org/10.1146/annurev.polisci.031908.220508",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Hicken, A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2011",
+   "year_numeric": 2011,
+   "title": "Clientelism",
+   "container": "Annual Review of Political Science",
+   "volume": "14",
+   "issue": null,
+   "pages": "289–310",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev.polisci.031908.220508",
+   "doi_url": "https://doi.org/10.1146/annurev.polisci.031908.220508",
+   "url": null,
+   "cited_in": [
+    "SCG-006",
+    "SCG-020",
+    "SCG-025",
+    "SCG-042",
+    "SCG-043"
+   ],
+   "parts": [
+    1,
+    3,
+    4,
+    6
+   ],
+   "bibtex_key": "hicken2011"
+  },
+  {
+   "id": "BIB-058",
+   "reference": "Hofferth, S. L., Boisjoly, J., & Duncan, G. J. (1999). The development of social capital. Rationality and Society, 11(1), 79–110. https://doi.org/10.1177/104346399011001004",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Hofferth, S. L.",
+    "Boisjoly, J.",
+    "Duncan, G. J."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1999",
+   "year_numeric": 1999,
+   "title": "The development of social capital",
+   "container": "Rationality and Society",
+   "volume": "11",
+   "issue": "1",
+   "pages": "79–110",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1177/104346399011001004",
+   "doi_url": "https://doi.org/10.1177/104346399011001004",
+   "url": null,
+   "cited_in": [
+    "SCG-021",
+    "SCG-044"
+   ],
+   "parts": [
+    1,
+    6
+   ],
+   "bibtex_key": "hofferth1999"
+  },
+  {
+   "id": "BIB-059",
+   "reference": "Ibrahim, B., & Sherif, D. H. (Eds.). (2008). From charity to social change: Trends in Arab philanthropy. American University in Cairo Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Ibrahim, B.",
+    "Sherif, D. H."
+   ],
+   "editors_in_author_position": true,
+   "corporate_author": null,
+   "year": "2008",
+   "year_numeric": 2008,
+   "title": "From charity to social change: Trends in Arab philanthropy",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "American University in Cairo Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-033"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "ibrahim2008"
+  },
+  {
+   "id": "BIB-060",
+   "reference": "International Labour Office. (2011). Manual on the measurement of volunteer work.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [],
+   "editors_in_author_position": false,
+   "corporate_author": "International Labour Office",
+   "year": "2011",
+   "year_numeric": 2011,
+   "title": "Manual on the measurement of volunteer work",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-033"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "internationallabouroffic2011"
+  },
+  {
+   "id": "BIB-061",
+   "reference": "International Labour Organization. (2016, April 14). Volunteer work. https://www.ilo.org/resource/volunteer-work",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [],
+   "editors_in_author_position": false,
+   "corporate_author": "International Labour Organization",
+   "year": "2016",
+   "year_numeric": 2016,
+   "title": "Volunteer work",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": "https://www.ilo.org/resource/volunteer-work",
+   "cited_in": [
+    "SCG-033"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "internationallabourorgan2016"
+  },
+  {
+   "id": "BIB-062",
+   "reference": "Irwin, K. (2009). Prosocial behavior across cultures: The effects of institutional versus generalized trust. Advances in Group Processes, 26, 165–198. https://doi.org/10.1108/S0882-6145(2009)0000026010",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Irwin, K."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2009",
+   "year_numeric": 2009,
+   "title": "Prosocial behavior across cultures: The effects of institutional versus generalized trust",
+   "container": "Advances in Group Processes",
+   "volume": "26",
+   "issue": null,
+   "pages": "165–198",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1108/S0882-6145(2009)0000026010",
+   "doi_url": "https://doi.org/10.1108/S0882-6145(2009)0000026010",
+   "url": null,
+   "cited_in": [
+    "SCG-005"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "irwin2009"
+  },
+  {
+   "id": "BIB-063",
+   "reference": "Jamal, A. (2007b). When is social trust a desirable outcome? Examining levels of trust in the Arab world. Comparative Political Studies, 40(11), 1328–1349.",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Jamal, A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2007b",
+   "year_numeric": 2007,
+   "title": "When is social trust a desirable outcome?",
+   "container": "Examining levels of trust in the Arab world. Comparative Political Studies",
+   "volume": "40",
+   "issue": "11",
+   "pages": "1328–1349",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-004"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "jamal2007b"
+  },
+  {
+   "id": "BIB-064",
+   "reference": "Jamal, A. A. (2007a). Barriers to democracy: The other side of social capital in Palestine and the Arab world. Princeton University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Jamal, A. A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2007a",
+   "year_numeric": 2007,
+   "title": "Barriers to democracy: The other side of social capital in Palestine and the Arab world",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Princeton University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-003",
+    "SCG-027",
+    "SCG-031",
+    "SCG-046"
+   ],
+   "parts": [
+    1,
+    3,
+    4,
+    7
+   ],
+   "bibtex_key": "jamal2007a"
+  },
+  {
+   "id": "BIB-065",
+   "reference": "Jamal, A., & Nooruddin, I. (2010). The democratic utility of trust: A cross-national analysis. The Journal of Politics, 72(1), 45–59. https://doi.org/10.1017/S0022381609990466",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Jamal, A.",
+    "Nooruddin, I."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2010",
+   "year_numeric": 2010,
+   "title": "The democratic utility of trust: A cross-national analysis",
+   "container": "The Journal of Politics",
+   "volume": "72",
+   "issue": "1",
+   "pages": "45–59",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/S0022381609990466",
+   "doi_url": "https://doi.org/10.1017/S0022381609990466",
+   "url": null,
+   "cited_in": [
+    "SCG-004"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "jamal2010"
+  },
+  {
+   "id": "BIB-066",
+   "reference": "Jamal, A., & Tessler, M. (2008). The democracy barometers (part II): Attitudes in the Arab world. Journal of Democracy, 19(1), 97–110. https://doi.org/10.1353/jod.2008.0004",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Jamal, A.",
+    "Tessler, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2008",
+   "year_numeric": 2008,
+   "title": "The democracy barometers (part II): Attitudes in the Arab world",
+   "container": "Journal of Democracy",
+   "volume": "19",
+   "issue": "1",
+   "pages": "97–110",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1353/jod.2008.0004",
+   "doi_url": "https://doi.org/10.1353/jod.2008.0004",
+   "url": null,
+   "cited_in": [
+    "SCG-012",
+    "SCG-049"
+   ],
+   "parts": [
+    2,
+    7
+   ],
+   "bibtex_key": "jamal2008"
+  },
+  {
+   "id": "BIB-067",
+   "reference": "Joseph, S. (1993). Connectivity and patriarchy among urban working class Arab families in Lebanon. Ethos, 21(4), 452–484. https://doi.org/10.1525/eth.1993.21.4.02a00040",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Joseph, S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1993",
+   "year_numeric": 1993,
+   "title": "Connectivity and patriarchy among urban working class Arab families in Lebanon",
+   "container": "Ethos",
+   "volume": "21",
+   "issue": "4",
+   "pages": "452–484",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1525/eth.1993.21.4.02a00040",
+   "doi_url": "https://doi.org/10.1525/eth.1993.21.4.02a00040",
+   "url": null,
+   "cited_in": [
+    "SCG-044"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "joseph1993"
+  },
+  {
+   "id": "BIB-068",
+   "reference": "Kandiyoti, D. (1988). Bargaining with patriarchy. Gender and Society, 2(3), 274–290. https://doi.org/10.1177/089124388002003004",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Kandiyoti, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1988",
+   "year_numeric": 1988,
+   "title": "Bargaining with patriarchy",
+   "container": "Gender and Society",
+   "volume": "2",
+   "issue": "3",
+   "pages": "274–290",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1177/089124388002003004",
+   "doi_url": "https://doi.org/10.1177/089124388002003004",
+   "url": null,
+   "cited_in": [
+    "SCG-034",
+    "SCG-044"
+   ],
+   "parts": [
+    4,
+    6
+   ],
+   "bibtex_key": "kandiyoti1988"
+  },
+  {
+   "id": "BIB-069",
+   "reference": "Kitschelt, H., & Wilkinson, S. I. (Eds.). (2007). Patrons, clients and policies: Patterns of democratic accountability and political competition. Cambridge University Press. https://doi.org/10.1017/CBO9780511585869",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Kitschelt, H.",
+    "Wilkinson, S. I."
+   ],
+   "editors_in_author_position": true,
+   "corporate_author": null,
+   "year": "2007",
+   "year_numeric": 2007,
+   "title": "Patrons, clients and policies: Patterns of democratic accountability and political competition",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/CBO9780511585869",
+   "doi_url": "https://doi.org/10.1017/CBO9780511585869",
+   "url": null,
+   "cited_in": [
+    "SCG-043"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "kitschelt2007"
+  },
+  {
+   "id": "BIB-070",
+   "reference": "Knack, S., & Keefer, P. (1997). Does social capital have an economic payoff? A cross-country investigation. Quarterly Journal of Economics, 112(4), 1251–1288. https://doi.org/10.1162/003355300555475",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Knack, S.",
+    "Keefer, P."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1997",
+   "year_numeric": 1997,
+   "title": "Does social capital have an economic payoff?",
+   "container": "A cross-country investigation. Quarterly Journal of Economics",
+   "volume": "112",
+   "issue": "4",
+   "pages": "1251–1288",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1162/003355300555475",
+   "doi_url": "https://doi.org/10.1162/003355300555475",
+   "url": null,
+   "cited_in": [
+    "SCG-004",
+    "SCG-031",
+    "SCG-047"
+   ],
+   "parts": [
+    2,
+    4,
+    7
+   ],
+   "bibtex_key": "knack1997"
+  },
+  {
+   "id": "BIB-071",
+   "reference": "Komter, A. E. (2005). Social solidarity and the gift. Cambridge University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Komter, A. E."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2005",
+   "year_numeric": 2005,
+   "title": "Social solidarity and the gift",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-029"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "komter2005"
+  },
+  {
+   "id": "BIB-072",
+   "reference": "Krishna, A., & Shrader, E. (1999, June 22–24). Social capital assessment tool [Paper presentation]. Conference on Social Capital and Poverty Reduction, The World Bank, Washington, DC, United States.",
+   "type_group": "book_report_other",
+   "entry_type": "conference",
+   "authors": [
+    "Krishna, A.",
+    "Shrader, E."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1999",
+   "year_numeric": 1999,
+   "title": "Social capital assessment tool [Paper presentation]",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Conference on Social Capital and Poverty Reduction, The World Bank, Washington, DC, United States",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-007",
+    "SCG-049"
+   ],
+   "parts": [
+    1,
+    7
+   ],
+   "bibtex_key": "krishna1999"
+  },
+  {
+   "id": "BIB-073",
+   "reference": "Kuran, T. (2011). The long divergence: How Islamic law held back the Middle East. Princeton University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Kuran, T."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2011",
+   "year_numeric": 2011,
+   "title": "The long divergence: How Islamic law held back the Middle East",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Princeton University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-026"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "kuran2011"
+  },
+  {
+   "id": "BIB-074",
+   "reference": "Levi, M., & Stoker, L. (2000). Political trust and trustworthiness. Annual Review of Political Science, 3, 475–507. https://doi.org/10.1146/annurev.polisci.3.1.475",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Levi, M.",
+    "Stoker, L."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "Political trust and trustworthiness",
+   "container": "Annual Review of Political Science",
+   "volume": "3",
+   "issue": null,
+   "pages": "475–507",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev.polisci.3.1.475",
+   "doi_url": "https://doi.org/10.1146/annurev.polisci.3.1.475",
+   "url": null,
+   "cited_in": [
+    "SCG-005",
+    "SCG-012",
+    "SCG-015"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "levi2000"
+  },
+  {
+   "id": "BIB-075",
+   "reference": "Levitas, R., Pantazis, C., Fahmy, E., Gordon, D., Lloyd, E., & Patsios, D. (2007). The multi-dimensional analysis of social exclusion. Department of Sociology and School for Social Policy, Townsend Centre for the Study of Poverty and Bristol Institute for Public Affairs, University of Bristol.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Levitas, R.",
+    "Pantazis, C.",
+    "Fahmy, E.",
+    "Gordon, D.",
+    "Lloyd, E.",
+    "Patsios, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2007",
+   "year_numeric": 2007,
+   "title": "The multi-dimensional analysis of social exclusion",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Department of Sociology and School for Social Policy, Townsend Centre for the Study of Poverty and Bristol Institute for Public Affairs, University of Bristol",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-035"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "levitas2007"
+  },
+  {
+   "id": "BIB-076",
+   "reference": "Lin, N. (2000). Inequality in social capital. Contemporary Sociology, 29(6), 785–795. https://doi.org/10.2307/2654086",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Lin, N."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "Inequality in social capital",
+   "container": "Contemporary Sociology",
+   "volume": "29",
+   "issue": "6",
+   "pages": "785–795",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.2307/2654086",
+   "doi_url": "https://doi.org/10.2307/2654086",
+   "url": null,
+   "cited_in": [
+    "SCG-045"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "lin2000"
+  },
+  {
+   "id": "BIB-077",
+   "reference": "Lin, N. (2001). Social capital: A theory of social structure and action. Cambridge University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Lin, N."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2001",
+   "year_numeric": 2001,
+   "title": "Social capital: A theory of social structure and action",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-006",
+    "SCG-008",
+    "SCG-017",
+    "SCG-019",
+    "SCG-021",
+    "SCG-024",
+    "SCG-028",
+    "SCG-045"
+   ],
+   "parts": [
+    1,
+    3,
+    7
+   ],
+   "bibtex_key": "lin2001"
+  },
+  {
+   "id": "BIB-078",
+   "reference": "Lin, N., Fu, Y., & Hsung, R. (2001). The position generator: Measurement techniques for investigations of social capital. In N. Lin, K. Cook, & R. S. Burt (Eds.), Social capital: Theory and research (pp. 57–81). Aldine de Gruyter.",
+   "type_group": "book_chapter",
+   "entry_type": "chapter",
+   "authors": [
+    "Lin, N.",
+    "Fu, Y.",
+    "Hsung, R."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2001",
+   "year_numeric": 2001,
+   "title": "The position generator: Measurement techniques for investigations of social capital",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": "pp. 57–81",
+   "publisher": "Aldine de Gruyter",
+   "book_title": "Social capital: Theory and research",
+   "book_editors": "N. Lin, K. Cook, & R. S. Burt",
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-049"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "lin2001b"
+  },
+  {
+   "id": "BIB-079",
+   "reference": "Loewe, M., Blume, J., & Speer, J. (2008). How favoritism affects the business climate: Empirical evidence from Jordan. Middle East Journal, 62(2), 259–276.",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Loewe, M.",
+    "Blume, J.",
+    "Speer, J."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2008",
+   "year_numeric": 2008,
+   "title": "How favoritism affects the business climate: Empirical evidence from Jordan",
+   "container": "Middle East Journal",
+   "volume": "62",
+   "issue": "2",
+   "pages": "259–276",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-006",
+    "SCG-036",
+    "SCG-041"
+   ],
+   "parts": [
+    1,
+    5,
+    6
+   ],
+   "bibtex_key": "loewe2008"
+  },
+  {
+   "id": "BIB-080",
+   "reference": "Lust, E. (2009). Democratization by elections? Competitive clientelism in the Middle East. Journal of Democracy, 20(3), 122–135. https://doi.org/10.1353/jod.0.0099",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Lust, E."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2009",
+   "year_numeric": 2009,
+   "title": "Democratization by elections?",
+   "container": "Competitive clientelism in the Middle East. Journal of Democracy",
+   "volume": "20",
+   "issue": "3",
+   "pages": "122–135",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1353/jod.0.0099",
+   "doi_url": "https://doi.org/10.1353/jod.0.0099",
+   "url": null,
+   "cited_in": [
+    "SCG-006",
+    "SCG-025",
+    "SCG-043"
+   ],
+   "parts": [
+    1,
+    3,
+    6
+   ],
+   "bibtex_key": "lust2009"
+  },
+  {
+   "id": "BIB-081",
+   "reference": "Marsden, P. V., & Campbell, K. E. (1984). Measuring tie strength. Social Forces, 63(2), 482–501. https://doi.org/10.1093/sf/63.2.482",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Marsden, P. V.",
+    "Campbell, K. E."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1984",
+   "year_numeric": 1984,
+   "title": "Measuring tie strength",
+   "container": "Social Forces",
+   "volume": "63",
+   "issue": "2",
+   "pages": "482–501",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1093/sf/63.2.482",
+   "doi_url": "https://doi.org/10.1093/sf/63.2.482",
+   "url": null,
+   "cited_in": [
+    "SCG-018"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "marsden1984"
+  },
+  {
+   "id": "BIB-082",
+   "reference": "Mayer, R. C., Davis, J. H., & Schoorman, F. D. (1995). An integrative model of organizational trust. Academy of Management Review, 20(3), 709–734. https://doi.org/10.5465/amr.1995.9508080335",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Mayer, R. C.",
+    "Davis, J. H.",
+    "Schoorman, F. D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1995",
+   "year_numeric": 1995,
+   "title": "An integrative model of organizational trust",
+   "container": "Academy of Management Review",
+   "volume": "20",
+   "issue": "3",
+   "pages": "709–734",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.5465/amr.1995.9508080335",
+   "doi_url": "https://doi.org/10.5465/amr.1995.9508080335",
+   "url": null,
+   "cited_in": [
+    "SCG-011",
+    "SCG-015"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "mayer1995"
+  },
+  {
+   "id": "BIB-083",
+   "reference": "McPherson, M., Smith-Lovin, L., & Cook, J. M. (2001). Birds of a feather: Homophily in social networks. Annual Review of Sociology, 27, 415–444. https://doi.org/10.1146/annurev.soc.27.1.415",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "McPherson, M.",
+    "Smith-Lovin, L.",
+    "Cook, J. M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2001",
+   "year_numeric": 2001,
+   "title": "Birds of a feather: Homophily in social networks",
+   "container": "Annual Review of Sociology",
+   "volume": "27",
+   "issue": null,
+   "pages": "415–444",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev.soc.27.1.415",
+   "doi_url": "https://doi.org/10.1146/annurev.soc.27.1.415",
+   "url": null,
+   "cited_in": [
+    "SCG-045"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "mcpherson2001"
+  },
+  {
+   "id": "BIB-084",
+   "reference": "Menaldo, V. (2012). The Middle East and North Africa's resilient monarchs. The Journal of Politics, 74(3), 707–722. https://doi.org/10.1017/S0022381612000436",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Menaldo, V."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2012",
+   "year_numeric": 2012,
+   "title": "The Middle East and North Africa's resilient monarchs",
+   "container": "The Journal of Politics",
+   "volume": "74",
+   "issue": "3",
+   "pages": "707–722",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/S0022381612000436",
+   "doi_url": "https://doi.org/10.1017/S0022381612000436",
+   "url": null,
+   "cited_in": [
+    "SCG-036"
+   ],
+   "parts": [
+    5
+   ],
+   "bibtex_key": "menaldo2012"
+  },
+  {
+   "id": "BIB-085",
+   "reference": "Middle East Youth Initiative. (2007a). Youth exclusion in Egypt: In search of 'second chances' (Working Paper No. 2). Wolfensohn Center for Development and Dubai School of Government.",
+   "type_group": "book_report_other",
+   "entry_type": "report",
+   "authors": [],
+   "editors_in_author_position": false,
+   "corporate_author": "Middle East Youth Initiative",
+   "year": "2007a",
+   "year_numeric": 2007,
+   "title": "Youth exclusion in Egypt: In search of 'second chances' (Working Paper No. 2)",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Wolfensohn Center for Development and Dubai School of Government",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-035"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "middleeastyouthinitiativ2007a"
+  },
+  {
+   "id": "BIB-086",
+   "reference": "Middle East Youth Initiative. (2007b). Social exclusion: Comparative analysis of Europe and Middle East youth. Dubai School of Government.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [],
+   "editors_in_author_position": false,
+   "corporate_author": "Middle East Youth Initiative",
+   "year": "2007b",
+   "year_numeric": 2007,
+   "title": "Social exclusion: Comparative analysis of Europe and Middle East youth",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Dubai School of Government",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-035"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "middleeastyouthinitiativ2007b"
+  },
+  {
+   "id": "BIB-087",
+   "reference": "Mishler, W., & Rose, R. (2001). What are the origins of political trust? Testing institutional and cultural theories in post-communist societies. Comparative Political Studies, 34(1), 30–62.",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Mishler, W.",
+    "Rose, R."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2001",
+   "year_numeric": 2001,
+   "title": "What are the origins of political trust?",
+   "container": "Testing institutional and cultural theories in post-communist societies. Comparative Political Studies",
+   "volume": "34",
+   "issue": "1",
+   "pages": "30–62",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-005",
+    "SCG-012"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "mishler2001"
+  },
+  {
+   "id": "BIB-088",
+   "reference": "Moran, P. (2005). Structural vs. relational embeddedness: Social capital and managerial performance. Strategic Management Journal, 26(12), 1129–1151. https://doi.org/10.1002/smj.486",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Moran, P."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2005",
+   "year_numeric": 2005,
+   "title": "Structural vs",
+   "container": "relational embeddedness: Social capital and managerial performance. Strategic Management Journal",
+   "volume": "26",
+   "issue": "12",
+   "pages": "1129–1151",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1002/smj.486",
+   "doi_url": "https://doi.org/10.1002/smj.486",
+   "url": null,
+   "cited_in": [
+    "SCG-026"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "moran2005"
+  },
+  {
+   "id": "BIB-089",
+   "reference": "Nahapiet, J., & Ghoshal, S. (1998). Social capital, intellectual capital, and the organizational advantage. Academy of Management Review, 23(2), 242–266. https://doi.org/10.5465/amr.1998.533225",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Nahapiet, J.",
+    "Ghoshal, S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1998",
+   "year_numeric": 1998,
+   "title": "Social capital, intellectual capital, and the organizational advantage",
+   "container": "Academy of Management Review",
+   "volume": "23",
+   "issue": "2",
+   "pages": "242–266",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.5465/amr.1998.533225",
+   "doi_url": "https://doi.org/10.5465/amr.1998.533225",
+   "url": null,
+   "cited_in": [
+    "SCG-007",
+    "SCG-008",
+    "SCG-009",
+    "SCG-026"
+   ],
+   "parts": [
+    1,
+    3
+   ],
+   "bibtex_key": "nahapiet1998"
+  },
+  {
+   "id": "BIB-090",
+   "reference": "Nannestad, P. (2008). What have we learned about generalized trust, if anything? Annual Review of Political Science, 11, 413–436. https://doi.org/10.1146/annurev.polisci.11.060606.135412",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Nannestad, P."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2008",
+   "year_numeric": 2008,
+   "title": "What have we learned about generalized trust, if anything?",
+   "container": "Annual Review of Political Science",
+   "volume": "11",
+   "issue": null,
+   "pages": "413–436",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev.polisci.11.060606.135412",
+   "doi_url": "https://doi.org/10.1146/annurev.polisci.11.060606.135412",
+   "url": null,
+   "cited_in": [
+    "SCG-049"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "nannestad2008"
+  },
+  {
+   "id": "BIB-091",
+   "reference": "Nannestad, P., Svendsen, G. T., Dinesen, P. T., & Sønderskov, K. M. (2014). Do institutions or culture determine the level of social trust? The natural experiment of migration from non-western to western countries. Journal of Ethnic and Migration Studies, 40(4), 544–565. https://doi.org/10.1080/1369183X.2013.830499",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Nannestad, P.",
+    "Svendsen, G. T.",
+    "Dinesen, P. T.",
+    "Sønderskov, K. M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2014",
+   "year_numeric": 2014,
+   "title": "Do institutions or culture determine the level of social trust?",
+   "container": "The natural experiment of migration from non-western to western countries. Journal of Ethnic and Migration Studies",
+   "volume": "40",
+   "issue": "4",
+   "pages": "544–565",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1080/1369183X.2013.830499",
+   "doi_url": "https://doi.org/10.1080/1369183X.2013.830499",
+   "url": null,
+   "cited_in": [
+    "SCG-004"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "nannestad2014"
+  },
+  {
+   "id": "BIB-092",
+   "reference": "Narayan, D. (1999). Bonds and bridges: Social capital and poverty. Policy Research Working Paper 2167. World Bank.",
+   "type_group": "book_report_other",
+   "entry_type": "report",
+   "authors": [
+    "Narayan, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1999",
+   "year_numeric": 1999,
+   "title": "Bonds and bridges: Social capital and poverty",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Policy Research Working Paper 2167. World Bank",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-002",
+    "SCG-003"
+   ],
+   "parts": [
+    1
+   ],
+   "bibtex_key": "narayan1999"
+  },
+  {
+   "id": "BIB-093",
+   "reference": "Narayan, D., & Pritchett, L. (1999). Cents and sociability: Household income and social capital in rural Tanzania. Economic Development and Cultural Change, 47(4), 871–897. https://doi.org/10.1086/452436",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Narayan, D.",
+    "Pritchett, L."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1999",
+   "year_numeric": 1999,
+   "title": "Cents and sociability: Household income and social capital in rural Tanzania",
+   "container": "Economic Development and Cultural Change",
+   "volume": "47",
+   "issue": "4",
+   "pages": "871–897",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1086/452436",
+   "doi_url": "https://doi.org/10.1086/452436",
+   "url": null,
+   "cited_in": [
+    "SCG-047"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "narayan1999b"
+  },
+  {
+   "id": "BIB-094",
+   "reference": "Newton, K., & Zmerli, S. (2011). Three forms of trust and their association. European Political Science Review, 3(2), 169–200. https://doi.org/10.1017/S1755773910000330",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Newton, K.",
+    "Zmerli, S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2011",
+   "year_numeric": 2011,
+   "title": "Three forms of trust and their association",
+   "container": "European Political Science Review",
+   "volume": "3",
+   "issue": "2",
+   "pages": "169–200",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/S1755773910000330",
+   "doi_url": "https://doi.org/10.1017/S1755773910000330",
+   "url": null,
+   "cited_in": [
+    "SCG-004",
+    "SCG-010",
+    "SCG-011"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "newton2011"
+  },
+  {
+   "id": "BIB-095",
+   "reference": "North, D. C. (1990). Institutions, institutional change and economic performance. Cambridge University Press. https://doi.org/10.1017/CBO9780511808678",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "North, D. C."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1990",
+   "year_numeric": 1990,
+   "title": "Institutions, institutional change and economic performance",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/CBO9780511808678",
+   "doi_url": "https://doi.org/10.1017/CBO9780511808678",
+   "url": null,
+   "cited_in": [
+    "SCG-036"
+   ],
+   "parts": [
+    5
+   ],
+   "bibtex_key": "north1990"
+  },
+  {
+   "id": "BIB-096",
+   "reference": "North, D. C. (1991). Institutions. Journal of Economic Perspectives, 5(1), 97–112. https://doi.org/10.1257/jep.5.1.97",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "North, D. C."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1991",
+   "year_numeric": 1991,
+   "title": "Institutions",
+   "container": "Journal of Economic Perspectives",
+   "volume": "5",
+   "issue": "1",
+   "pages": "97–112",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1257/jep.5.1.97",
+   "doi_url": "https://doi.org/10.1257/jep.5.1.97",
+   "url": null,
+   "cited_in": [
+    "SCG-036",
+    "SCG-037"
+   ],
+   "parts": [
+    5
+   ],
+   "bibtex_key": "north1991"
+  },
+  {
+   "id": "BIB-097",
+   "reference": "Nowak, M. A., & Sigmund, K. (2005). Evolution of indirect reciprocity. Nature, 437(7063), 1291–1298. https://doi.org/10.1038/nature04131",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Nowak, M. A.",
+    "Sigmund, K."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2005",
+   "year_numeric": 2005,
+   "title": "Evolution of indirect reciprocity",
+   "container": "Nature",
+   "volume": "437",
+   "issue": "7063",
+   "pages": "1291–1298",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1038/nature04131",
+   "doi_url": "https://doi.org/10.1038/nature04131",
+   "url": null,
+   "cited_in": [
+    "SCG-020"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "nowak2005"
+  },
+  {
+   "id": "BIB-098",
+   "reference": "Olson, M. (1965). The logic of collective action: Public goods and the theory of groups. Harvard University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Olson, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1965",
+   "year_numeric": 1965,
+   "title": "The logic of collective action: Public goods and the theory of groups",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Harvard University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-032"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "olson1965"
+  },
+  {
+   "id": "BIB-099",
+   "reference": "Ostrom, E. (1990). Governing the commons: The evolution of institutions for collective action. Cambridge University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Ostrom, E."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1990",
+   "year_numeric": 1990,
+   "title": "Governing the commons: The evolution of institutions for collective action",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-032"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "ostrom1990"
+  },
+  {
+   "id": "BIB-100",
+   "reference": "Ostrom, E. (2000). Collective action and the evolution of social norms. Journal of Economic Perspectives, 14(3), 137–158. https://doi.org/10.1257/jep.14.3.137",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Ostrom, E."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "Collective action and the evolution of social norms",
+   "container": "Journal of Economic Perspectives",
+   "volume": "14",
+   "issue": "3",
+   "pages": "137–158",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1257/jep.14.3.137",
+   "doi_url": "https://doi.org/10.1257/jep.14.3.137",
+   "url": null,
+   "cited_in": [
+    "SCG-032",
+    "SCG-034",
+    "SCG-037"
+   ],
+   "parts": [
+    4,
+    5
+   ],
+   "bibtex_key": "ostrom2000"
+  },
+  {
+   "id": "BIB-101",
+   "reference": "Paxton, P. (1999). Is social capital declining in the United States? A multiple indicator assessment. American Journal of Sociology, 105(1), 88–127. https://doi.org/10.1086/210268",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Paxton, P."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1999",
+   "year_numeric": 1999,
+   "title": "Is social capital declining in the United States?",
+   "container": "A multiple indicator assessment. American Journal of Sociology",
+   "volume": "105",
+   "issue": "1",
+   "pages": "88–127",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1086/210268",
+   "doi_url": "https://doi.org/10.1086/210268",
+   "url": null,
+   "cited_in": [
+    "SCG-049"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "paxton1999"
+  },
+  {
+   "id": "BIB-102",
+   "reference": "Pettigrew, T. F., & Tropp, L. R. (2006). A meta-analytic test of intergroup contact theory. Journal of Personality and Social Psychology, 90(5), 751–783. https://doi.org/10.1037/0022-3514.90.5.751",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Pettigrew, T. F.",
+    "Tropp, L. R."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2006",
+   "year_numeric": 2006,
+   "title": "A meta-analytic test of intergroup contact theory",
+   "container": "Journal of Personality and Social Psychology",
+   "volume": "90",
+   "issue": "5",
+   "pages": "751–783",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1037/0022-3514.90.5.751",
+   "doi_url": "https://doi.org/10.1037/0022-3514.90.5.751",
+   "url": null,
+   "cited_in": [
+    "SCG-014"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "pettigrew2006"
+  },
+  {
+   "id": "BIB-103",
+   "reference": "Polanyi, K. (1944). The great transformation: The political and economic origins of our time. Farrar and Rinehart.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Polanyi, K."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1944",
+   "year_numeric": 1944,
+   "title": "The great transformation: The political and economic origins of our time",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Farrar and Rinehart",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-026"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "polanyi1944"
+  },
+  {
+   "id": "BIB-104",
+   "reference": "Portes, A. (1998). Social capital: Its origins and applications in modern sociology. Annual Review of Sociology, 24, 1–24. https://doi.org/10.1146/annurev.soc.24.1.1",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Portes, A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1998",
+   "year_numeric": 1998,
+   "title": "Social capital: Its origins and applications in modern sociology",
+   "container": "Annual Review of Sociology",
+   "volume": "24",
+   "issue": null,
+   "pages": "1–24",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev.soc.24.1.1",
+   "doi_url": "https://doi.org/10.1146/annurev.soc.24.1.1",
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-002",
+    "SCG-022",
+    "SCG-027",
+    "SCG-035",
+    "SCG-045",
+    "SCG-046"
+   ],
+   "parts": [
+    1,
+    3,
+    4,
+    7
+   ],
+   "bibtex_key": "portes1998"
+  },
+  {
+   "id": "BIB-105",
+   "reference": "Portes, A., & Sensenbrenner, J. (1993). Embeddedness and immigration: Notes on the social determinants of economic action. American Journal of Sociology, 98(6), 1320–1350. https://doi.org/10.1086/230191",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Portes, A.",
+    "Sensenbrenner, J."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1993",
+   "year_numeric": 1993,
+   "title": "Embeddedness and immigration: Notes on the social determinants of economic action",
+   "container": "American Journal of Sociology",
+   "volume": "98",
+   "issue": "6",
+   "pages": "1320–1350",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1086/230191",
+   "doi_url": "https://doi.org/10.1086/230191",
+   "url": null,
+   "cited_in": [
+    "SCG-026",
+    "SCG-027",
+    "SCG-035",
+    "SCG-046"
+   ],
+   "parts": [
+    3,
+    4,
+    7
+   ],
+   "bibtex_key": "portes1993"
+  },
+  {
+   "id": "BIB-106",
+   "reference": "Putnam, R. D. (2000). Bowling alone: The collapse and revival of American community. Simon and Schuster.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Putnam, R. D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "Bowling alone: The collapse and revival of American community",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Simon and Schuster",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-002",
+    "SCG-003",
+    "SCG-014",
+    "SCG-020",
+    "SCG-022",
+    "SCG-024",
+    "SCG-029",
+    "SCG-030",
+    "SCG-031"
+   ],
+   "parts": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "bibtex_key": "putnam2000"
+  },
+  {
+   "id": "BIB-107",
+   "reference": "Putnam, R. D. (2007). E pluribus unum: Diversity and community in the twenty-first century. The 2006 Johan Skytte Prize Lecture. Scandinavian Political Studies, 30(2), 137–174. https://doi.org/10.1111/j.1467-9477.2007.00176.x",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Putnam, R. D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2007",
+   "year_numeric": 2007,
+   "title": "E pluribus unum: Diversity and community in the twenty-first century",
+   "container": "The 2006 Johan Skytte Prize Lecture. Scandinavian Political Studies",
+   "volume": "30",
+   "issue": "2",
+   "pages": "137–174",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1111/j.1467-9477.2007.00176.x",
+   "doi_url": "https://doi.org/10.1111/j.1467-9477.2007.00176.x",
+   "url": null,
+   "cited_in": [
+    "SCG-003"
+   ],
+   "parts": [
+    1
+   ],
+   "bibtex_key": "putnam2007"
+  },
+  {
+   "id": "BIB-108",
+   "reference": "Reeskens, T., & Hooghe, M. (2008). Cross-cultural measurement equivalence of generalized trust: Evidence from the European Social Survey (2002 and 2004). Social Indicators Research, 85(3), 515–532. https://doi.org/10.1007/s11205-007-9100-z",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Reeskens, T.",
+    "Hooghe, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2008",
+   "year_numeric": 2008,
+   "title": "Cross-cultural measurement equivalence of generalized trust: Evidence from the European Social Survey (2002 and 2004)",
+   "container": "Social Indicators Research",
+   "volume": "85",
+   "issue": "3",
+   "pages": "515–532",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1007/s11205-007-9100-z",
+   "doi_url": "https://doi.org/10.1007/s11205-007-9100-z",
+   "url": null,
+   "cited_in": [
+    "SCG-049"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "reeskens2008"
+  },
+  {
+   "id": "BIB-109",
+   "reference": "Ridge, H. M. (2024). Wasta and democratic attitudes in the Middle East. Middle East Law and Governance, 16(2), 117–143. https://doi.org/10.1163/18763375-20231409",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Ridge, H. M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2024",
+   "year_numeric": 2024,
+   "title": "Wasta and democratic attitudes in the Middle East",
+   "container": "Middle East Law and Governance",
+   "volume": "16",
+   "issue": "2",
+   "pages": "117–143",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1163/18763375-20231409",
+   "doi_url": "https://doi.org/10.1163/18763375-20231409",
+   "url": null,
+   "cited_in": [
+    "SCG-041",
+    "SCG-043",
+    "SCG-049"
+   ],
+   "parts": [
+    6,
+    7
+   ],
+   "bibtex_key": "ridge2024"
+  },
+  {
+   "id": "BIB-110",
+   "reference": "Rijkers, B., Freund, C., & Nucifora, A. (2017). All in the family: State capture in Tunisia. Journal of Development Economics, 124, 41–59. https://doi.org/10.1016/j.jdeveco.2016.08.002",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Rijkers, B.",
+    "Freund, C.",
+    "Nucifora, A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2017",
+   "year_numeric": 2017,
+   "title": "All in the family: State capture in Tunisia",
+   "container": "Journal of Development Economics",
+   "volume": "124",
+   "issue": null,
+   "pages": "41–59",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1016/j.jdeveco.2016.08.002",
+   "doi_url": "https://doi.org/10.1016/j.jdeveco.2016.08.002",
+   "url": null,
+   "cited_in": [
+    "SCG-006",
+    "SCG-008"
+   ],
+   "parts": [
+    1
+   ],
+   "bibtex_key": "rijkers2017"
+  },
+  {
+   "id": "BIB-111",
+   "reference": "Robinson, W. S. (1950). Ecological correlations and the behavior of individuals. American Sociological Review, 15(3), 351–357. https://doi.org/10.2307/2087176",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Robinson, W. S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1950",
+   "year_numeric": 1950,
+   "title": "Ecological correlations and the behavior of individuals",
+   "container": "American Sociological Review",
+   "volume": "15",
+   "issue": "3",
+   "pages": "351–357",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.2307/2087176",
+   "doi_url": "https://doi.org/10.2307/2087176",
+   "url": null,
+   "cited_in": [
+    "SCG-049"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "robinson1950"
+  },
+  {
+   "id": "BIB-112",
+   "reference": "Rothstein, B., & Stolle, D. (2008). The state and social capital: An institutional theory of generalized trust. Comparative Politics, 40(4), 441–459. https://www.jstor.org/stable/20434095",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Rothstein, B.",
+    "Stolle, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2008",
+   "year_numeric": 2008,
+   "title": "The state and social capital: An institutional theory of generalized trust",
+   "container": "Comparative Politics",
+   "volume": "40",
+   "issue": "4",
+   "pages": "441–459",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": "https://www.jstor.org/stable/20434095",
+   "cited_in": [
+    "SCG-004",
+    "SCG-005",
+    "SCG-036"
+   ],
+   "parts": [
+    2,
+    5
+   ],
+   "bibtex_key": "rothstein2008"
+  },
+  {
+   "id": "BIB-113",
+   "reference": "Rothstein, B., & Teorell, J. (2008). What is quality of government? A theory of impartial government institutions. Governance, 21(2), 165–190. https://doi.org/10.1111/j.1468-0491.2008.00391.x",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Rothstein, B.",
+    "Teorell, J."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2008",
+   "year_numeric": 2008,
+   "title": "What is quality of government?",
+   "container": "A theory of impartial government institutions. Governance",
+   "volume": "21",
+   "issue": "2",
+   "pages": "165–190",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1111/j.1468-0491.2008.00391.x",
+   "doi_url": "https://doi.org/10.1111/j.1468-0491.2008.00391.x",
+   "url": null,
+   "cited_in": [
+    "SCG-036"
+   ],
+   "parts": [
+    5
+   ],
+   "bibtex_key": "rothstein2008b"
+  },
+  {
+   "id": "BIB-114",
+   "reference": "Rotter, J. B. (1967). A new scale for the measurement of interpersonal trust. Journal of Personality, 35(4), 651–665. https://doi.org/10.1111/j.1467-6494.1967.tb01454.x",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Rotter, J. B."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1967",
+   "year_numeric": 1967,
+   "title": "A new scale for the measurement of interpersonal trust",
+   "container": "Journal of Personality",
+   "volume": "35",
+   "issue": "4",
+   "pages": "651–665",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1111/j.1467-6494.1967.tb01454.x",
+   "doi_url": "https://doi.org/10.1111/j.1467-6494.1967.tb01454.x",
+   "url": null,
+   "cited_in": [
+    "SCG-011"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "rotter1967"
+  },
+  {
+   "id": "BIB-115",
+   "reference": "Sahlins, M. (1972). Stone Age economics. Aldine-Atherton.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Sahlins, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1972",
+   "year_numeric": 1972,
+   "title": "Stone Age economics",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Aldine-Atherton",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-020"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "sahlins1972"
+  },
+  {
+   "id": "BIB-116",
+   "reference": "Saleh, D. (2023). Determinants of social capital in Middle East and North African (MENA) countries [Doctoral dissertation, Istanbul University].",
+   "type_group": "book_report_other",
+   "entry_type": "thesis",
+   "authors": [
+    "Saleh, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2023",
+   "year_numeric": 2023,
+   "title": "Determinants of social capital in Middle East and North African (MENA) countries [Doctoral dissertation, Istanbul University]",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-039",
+    "SCG-047",
+    "SCG-049"
+   ],
+   "parts": [
+    5,
+    7
+   ],
+   "bibtex_key": "saleh2023"
+  },
+  {
+   "id": "BIB-117",
+   "reference": "Saleh, D. (2024a). Social capital in Arab countries: A theoretical perspective. Sosyal Ekonomik Araştırmalar Dergisi (The Journal of Social Economic Research), 24(1), 15–28. https://doi.org/10.30976/susead.1405689",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Saleh, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2024a",
+   "year_numeric": 2024,
+   "title": "Social capital in Arab countries: A theoretical perspective",
+   "container": "Sosyal Ekonomik Araştırmalar Dergisi (The Journal of Social Economic Research)",
+   "volume": "24",
+   "issue": "1",
+   "pages": "15–28",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.30976/susead.1405689",
+   "doi_url": "https://doi.org/10.30976/susead.1405689",
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-007",
+    "SCG-008",
+    "SCG-019",
+    "SCG-047",
+    "SCG-049"
+   ],
+   "parts": [
+    1,
+    3,
+    7
+   ],
+   "bibtex_key": "saleh2024a"
+  },
+  {
+   "id": "BIB-118",
+   "reference": "Saleh, D. (2024b). Individual-level determinants of social capital: Some empirical evidence in MENA. İzmir İktisat Dergisi (İzmir Journal of Economics), 39(2), 524–543. https://doi.org/10.24988/ije.1316260",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Saleh, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2024b",
+   "year_numeric": 2024,
+   "title": "Individual-level determinants of social capital: Some empirical evidence in MENA",
+   "container": "İzmir İktisat Dergisi (İzmir Journal of Economics)",
+   "volume": "39",
+   "issue": "2",
+   "pages": "524–543",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.24988/ije.1316260",
+   "doi_url": "https://doi.org/10.24988/ije.1316260",
+   "url": null,
+   "cited_in": [
+    "SCG-002",
+    "SCG-003",
+    "SCG-009",
+    "SCG-010",
+    "SCG-013",
+    "SCG-014",
+    "SCG-016",
+    "SCG-018",
+    "SCG-021",
+    "SCG-044",
+    "SCG-045",
+    "SCG-049"
+   ],
+   "parts": [
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "bibtex_key": "saleh2024b"
+  },
+  {
+   "id": "BIB-119",
+   "reference": "Saleh, D. (2024c). Trust in Iran and Türkiye: A comparative study of interpersonal, institutional, and social trust. MANAS Sosyal Araştırmalar Dergisi (MANAS Journal of Social Studies), 13(4), 1468–1482. https://doi.org/10.33206/mjss.1413404",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Saleh, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2024c",
+   "year_numeric": 2024,
+   "title": "Trust in Iran and Türkiye: A comparative study of interpersonal, institutional, and social trust",
+   "container": "MANAS Sosyal Araştırmalar Dergisi (MANAS Journal of Social Studies)",
+   "volume": "13",
+   "issue": "4",
+   "pages": "1468–1482",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.33206/mjss.1413404",
+   "doi_url": "https://doi.org/10.33206/mjss.1413404",
+   "url": null,
+   "cited_in": [
+    "SCG-004",
+    "SCG-005",
+    "SCG-011",
+    "SCG-036"
+   ],
+   "parts": [
+    2,
+    5
+   ],
+   "bibtex_key": "saleh2024c"
+  },
+  {
+   "id": "BIB-120",
+   "reference": "Saleh, D., & Vergil, H. (2022). Religiosity, personal values, and social capital in the Middle East and North African (MENA) countries. Beykent Üniversitesi Sosyal Bilimler Dergisi (Beykent University Journal of Social Sciences), 15(2), 7–30. https://doi.org/10.18221/bujss.1190456",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Saleh, D.",
+    "Vergil, H."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2022",
+   "year_numeric": 2022,
+   "title": "Religiosity, personal values, and social capital in the Middle East and North African (MENA) countries",
+   "container": "Beykent Üniversitesi Sosyal Bilimler Dergisi (Beykent University Journal of Social Sciences)",
+   "volume": "15",
+   "issue": "2",
+   "pages": "7–30",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.18221/bujss.1190456",
+   "doi_url": "https://doi.org/10.18221/bujss.1190456",
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-031",
+    "SCG-034",
+    "SCG-049"
+   ],
+   "parts": [
+    1,
+    4,
+    7
+   ],
+   "bibtex_key": "saleh2022"
+  },
+  {
+   "id": "BIB-121",
+   "reference": "Saukani, N., & Ismail, N. A. (2019). Identifying the components of social capital by categorical principal component analysis (CATPCA). Social Indicators Research, 141, 631–655. https://doi.org/10.1007/s11205-018-1842-2",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Saukani, N.",
+    "Ismail, N. A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2019",
+   "year_numeric": 2019,
+   "title": "Identifying the components of social capital by categorical principal component analysis (CATPCA)",
+   "container": "Social Indicators Research",
+   "volume": "141",
+   "issue": null,
+   "pages": "631–655",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1007/s11205-018-1842-2",
+   "doi_url": "https://doi.org/10.1007/s11205-018-1842-2",
+   "url": null,
+   "cited_in": [
+    "SCG-049"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "saukani2019"
+  },
+  {
+   "id": "BIB-122",
+   "reference": "Schiefer, D., & van der Noll, J. (2017). The essentials of social cohesion: A literature review. Social Indicators Research, 132(2), 579–603. https://doi.org/10.1007/s11205-016-1314-5",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Schiefer, D.",
+    "van der Noll, J."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2017",
+   "year_numeric": 2017,
+   "title": "The essentials of social cohesion: A literature review",
+   "container": "Social Indicators Research",
+   "volume": "132",
+   "issue": "2",
+   "pages": "579–603",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1007/s11205-016-1314-5",
+   "doi_url": "https://doi.org/10.1007/s11205-016-1314-5",
+   "url": null,
+   "cited_in": [
+    "SCG-030"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "schiefer2017"
+  },
+  {
+   "id": "BIB-123",
+   "reference": "Schilke, O., Reimann, M., & Cook, K. S. (2021). Trust in social relations. Annual Review of Sociology, 47, 239–259. https://doi.org/10.1146/annurev-soc-082120-082850",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Schilke, O.",
+    "Reimann, M.",
+    "Cook, K. S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2021",
+   "year_numeric": 2021,
+   "title": "Trust in social relations",
+   "container": "Annual Review of Sociology",
+   "volume": "47",
+   "issue": null,
+   "pages": "239–259",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev-soc-082120-082850",
+   "doi_url": "https://doi.org/10.1146/annurev-soc-082120-082850",
+   "url": null,
+   "cited_in": [
+    "SCG-010",
+    "SCG-016"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "schilke2021"
+  },
+  {
+   "id": "BIB-124",
+   "reference": "Scott, J. C. (1972). Patron-client politics and political change in Southeast Asia. American Political Science Review, 66(1), 91–113. https://doi.org/10.2307/1959280",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Scott, J. C."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1972",
+   "year_numeric": 1972,
+   "title": "Patron-client politics and political change in Southeast Asia",
+   "container": "American Political Science Review",
+   "volume": "66",
+   "issue": "1",
+   "pages": "91–113",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.2307/1959280",
+   "doi_url": "https://doi.org/10.2307/1959280",
+   "url": null,
+   "cited_in": [
+    "SCG-042"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "scott1972"
+  },
+  {
+   "id": "BIB-125",
+   "reference": "Sen, A. (2000). Social exclusion: Concept, application, and scrutiny (Social Development Papers No. 1). Asian Development Bank.",
+   "type_group": "book_report_other",
+   "entry_type": "report",
+   "authors": [
+    "Sen, A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "Social exclusion: Concept, application, and scrutiny (Social Development Papers No. 1)",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Asian Development Bank",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-035"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "sen2000"
+  },
+  {
+   "id": "BIB-126",
+   "reference": "Sidani, Y. M., & Thornberry, J. (2013). Nepotism in the Arab world: An institutional theory perspective. Business Ethics Quarterly, 23(1), 69–96.",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Sidani, Y. M.",
+    "Thornberry, J."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2013",
+   "year_numeric": 2013,
+   "title": "Nepotism in the Arab world: An institutional theory perspective",
+   "container": "Business Ethics Quarterly",
+   "volume": "23",
+   "issue": "1",
+   "pages": "69–96",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-041"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "sidani2013"
+  },
+  {
+   "id": "BIB-127",
+   "reference": "Silver, H. (2007). The process of social exclusion: The dynamics of an evolving concept (Working Paper 95). Chronic Poverty Research Centre.",
+   "type_group": "book_report_other",
+   "entry_type": "report",
+   "authors": [
+    "Silver, H."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2007",
+   "year_numeric": 2007,
+   "title": "The process of social exclusion: The dynamics of an evolving concept (Working Paper 95)",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Chronic Poverty Research Centre",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-035"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "silver2007"
+  },
+  {
+   "id": "BIB-128",
+   "reference": "Singerman, D. (1995). Avenues of participation: Family, politics, and networks in urban quarters of Cairo. Princeton University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Singerman, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1995",
+   "year_numeric": 1995,
+   "title": "Avenues of participation: Family, politics, and networks in urban quarters of Cairo",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Princeton University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-023"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "singerman1995"
+  },
+  {
+   "id": "BIB-129",
+   "reference": "Spierings, N. (2019). Social trust in the Middle East and North Africa: The context-dependent impact of citizens' socio-economic and religious characteristics. European Sociological Review, 35(6), 894–911.",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Spierings, N."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2019",
+   "year_numeric": 2019,
+   "title": "Social trust in the Middle East and North Africa: The context-dependent impact of citizens' socio-economic and religious characteristics",
+   "container": "European Sociological Review",
+   "volume": "35",
+   "issue": "6",
+   "pages": "894–911",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-004",
+    "SCG-010",
+    "SCG-016"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "spierings2019"
+  },
+  {
+   "id": "BIB-130",
+   "reference": "Stokes, S. C. (2005). Perverse accountability: A formal model of machine politics with evidence from Argentina. American Political Science Review, 99(3), 315–325. https://doi.org/10.1017/S0003055405051683",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Stokes, S. C."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2005",
+   "year_numeric": 2005,
+   "title": "Perverse accountability: A formal model of machine politics with evidence from Argentina",
+   "container": "American Political Science Review",
+   "volume": "99",
+   "issue": "3",
+   "pages": "315–325",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/S0003055405051683",
+   "doi_url": "https://doi.org/10.1017/S0003055405051683",
+   "url": null,
+   "cited_in": [
+    "SCG-043"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "stokes2005"
+  },
+  {
+   "id": "BIB-131",
+   "reference": "Stokes, S. C., Dunning, T., Nazareno, M., & Brusco, V. (2013). Brokers, voters, and clientelism: The puzzle of distributive politics. Cambridge University Press. https://doi.org/10.1017/CBO9781107324909",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Stokes, S. C.",
+    "Dunning, T.",
+    "Nazareno, M.",
+    "Brusco, V."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2013",
+   "year_numeric": 2013,
+   "title": "Brokers, voters, and clientelism: The puzzle of distributive politics",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/CBO9781107324909",
+   "doi_url": "https://doi.org/10.1017/CBO9781107324909",
+   "url": null,
+   "cited_in": [
+    "SCG-043"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "stokes2013"
+  },
+  {
+   "id": "BIB-132",
+   "reference": "Stovel, K., & Shaw, L. (2012). Brokerage. Annual Review of Sociology, 38, 139–158. https://doi.org/10.1146/annurev-soc-081309-150054",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Stovel, K.",
+    "Shaw, L."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2012",
+   "year_numeric": 2012,
+   "title": "Brokerage",
+   "container": "Annual Review of Sociology",
+   "volume": "38",
+   "issue": null,
+   "pages": "139–158",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev-soc-081309-150054",
+   "doi_url": "https://doi.org/10.1146/annurev-soc-081309-150054",
+   "url": null,
+   "cited_in": [
+    "SCG-025"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "stovel2012"
+  },
+  {
+   "id": "BIB-133",
+   "reference": "Szreter, S., & Woolcock, M. (2004). Health by association? Social capital, social theory, and the political economy of public health. International Journal of Epidemiology, 33(4), 650–667. https://doi.org/10.1093/ije/dyh013",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Szreter, S.",
+    "Woolcock, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2004",
+   "year_numeric": 2004,
+   "title": "Health by association?",
+   "container": "Social capital, social theory, and the political economy of public health. International Journal of Epidemiology",
+   "volume": "33",
+   "issue": "4",
+   "pages": "650–667",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1093/ije/dyh013",
+   "doi_url": "https://doi.org/10.1093/ije/dyh013",
+   "url": null,
+   "cited_in": [
+    "SCG-006"
+   ],
+   "parts": [
+    1
+   ],
+   "bibtex_key": "szreter2004"
+  },
+  {
+   "id": "BIB-134",
+   "reference": "Thoits, P. A. (2011). Mechanisms linking social ties and support to physical and mental health. Journal of Health and Social Behavior, 52(2), 145–161. https://doi.org/10.1177/0022146510395592",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Thoits, P. A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2011",
+   "year_numeric": 2011,
+   "title": "Mechanisms linking social ties and support to physical and mental health",
+   "container": "Journal of Health and Social Behavior",
+   "volume": "52",
+   "issue": "2",
+   "pages": "145–161",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1177/0022146510395592",
+   "doi_url": "https://doi.org/10.1177/0022146510395592",
+   "url": null,
+   "cited_in": [
+    "SCG-028"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "thoits2011"
+  },
+  {
+   "id": "BIB-135",
+   "reference": "Tsai, W., & Ghoshal, S. (1998). Social capital and value creation: The role of intrafirm networks. Academy of Management Journal, 41(4), 464–476. https://doi.org/10.5465/257085",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Tsai, W.",
+    "Ghoshal, S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1998",
+   "year_numeric": 1998,
+   "title": "Social capital and value creation: The role of intrafirm networks",
+   "container": "Academy of Management Journal",
+   "volume": "41",
+   "issue": "4",
+   "pages": "464–476",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.5465/257085",
+   "doi_url": "https://doi.org/10.5465/257085",
+   "url": null,
+   "cited_in": [
+    "SCG-007",
+    "SCG-009"
+   ],
+   "parts": [
+    1
+   ],
+   "bibtex_key": "tsai1998"
+  },
+  {
+   "id": "BIB-136",
+   "reference": "Uphoff, N. (2000). Understanding social capital: Learning from the analysis and experience of participation. In P. Dasgupta & I. Serageldin (Eds.), Social Capital: A Multifaceted Perspective (pp. 215–249). World Bank.",
+   "type_group": "book_chapter",
+   "entry_type": "chapter",
+   "authors": [
+    "Uphoff, N."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "Understanding social capital: Learning from the analysis and experience of participation",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": "pp. 215–249",
+   "publisher": "World Bank",
+   "book_title": "Social Capital: A Multifaceted Perspective",
+   "book_editors": "P. Dasgupta & I. Serageldin",
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-007",
+    "SCG-008",
+    "SCG-009"
+   ],
+   "parts": [
+    1
+   ],
+   "bibtex_key": "uphoff2000"
+  },
+  {
+   "id": "BIB-137",
+   "reference": "Uslaner, E. M. (2002). The moral foundations of trust. Cambridge University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Uslaner, E. M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2002",
+   "year_numeric": 2002,
+   "title": "The moral foundations of trust",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-004",
+    "SCG-010",
+    "SCG-011"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "uslaner2002"
+  },
+  {
+   "id": "BIB-138",
+   "reference": "Uslaner, E. M. (2008). The foundations of trust: Macro and micro. Cambridge Journal of Economics, 32(2), 289–294. https://doi.org/10.1093/cje/bem039",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Uslaner, E. M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2008",
+   "year_numeric": 2008,
+   "title": "The foundations of trust: Macro and micro",
+   "container": "Cambridge Journal of Economics",
+   "volume": "32",
+   "issue": "2",
+   "pages": "289–294",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1093/cje/bem039",
+   "doi_url": "https://doi.org/10.1093/cje/bem039",
+   "url": null,
+   "cited_in": [
+    "SCG-004"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "uslaner2008"
+  },
+  {
+   "id": "BIB-139",
+   "reference": "Uzzi, B. (1997). Social structure and competition in interfirm networks: The paradox of embeddedness. Administrative Science Quarterly, 42(1), 35–67. https://doi.org/10.2307/2393808",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Uzzi, B."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1997",
+   "year_numeric": 1997,
+   "title": "Social structure and competition in interfirm networks: The paradox of embeddedness",
+   "container": "Administrative Science Quarterly",
+   "volume": "42",
+   "issue": "1",
+   "pages": "35–67",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.2307/2393808",
+   "doi_url": "https://doi.org/10.2307/2393808",
+   "url": null,
+   "cited_in": [
+    "SCG-023",
+    "SCG-026"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "uzzi1997"
+  },
+  {
+   "id": "BIB-140",
+   "reference": "Van der Gaag, M., & Snijders, T. A. B. (2005). The Resource Generator: Social capital quantification with concrete items. Social Networks, 27(1), 1–29. https://doi.org/10.1016/j.socnet.2004.10.001",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Van der Gaag, M.",
+    "Snijders, T. A. B."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2005",
+   "year_numeric": 2005,
+   "title": "The Resource Generator: Social capital quantification with concrete items",
+   "container": "Social Networks",
+   "volume": "27",
+   "issue": "1",
+   "pages": "1–29",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1016/j.socnet.2004.10.001",
+   "doi_url": "https://doi.org/10.1016/j.socnet.2004.10.001",
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-002",
+    "SCG-008",
+    "SCG-017",
+    "SCG-021",
+    "SCG-024",
+    "SCG-049"
+   ],
+   "parts": [
+    1,
+    3,
+    7
+   ],
+   "bibtex_key": "vandergaag2005"
+  },
+  {
+   "id": "BIB-141",
+   "reference": "Van der Gaag, M., Snijders, T. A. B., & Flap, H. (2008). Position generator measures and their relationship to other social capital measures. In N. Lin & B. H. Erickson (Eds.), Social Capital: An International Research Program (pp. 27–48). Oxford University Press.",
+   "type_group": "book_chapter",
+   "entry_type": "chapter",
+   "authors": [
+    "Van der Gaag, M.",
+    "Snijders, T. A. B.",
+    "Flap, H."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2008",
+   "year_numeric": 2008,
+   "title": "Position generator measures and their relationship to other social capital measures",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": "pp. 27–48",
+   "publisher": "Oxford University Press",
+   "book_title": "Social Capital: An International Research Program",
+   "book_editors": "N. Lin & B. H. Erickson",
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-021",
+    "SCG-024"
+   ],
+   "parts": [
+    1,
+    3
+   ],
+   "bibtex_key": "vandergaag2008"
+  },
+  {
+   "id": "BIB-142",
+   "reference": "Van Deth, J. W. (2014). A conceptual map of political participation. Acta Politica, 49(3), 349–367. https://doi.org/10.1057/ap.2014.6",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Van Deth, J. W."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2014",
+   "year_numeric": 2014,
+   "title": "A conceptual map of political participation",
+   "container": "Acta Politica",
+   "volume": "49",
+   "issue": "3",
+   "pages": "349–367",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1057/ap.2014.6",
+   "doi_url": "https://doi.org/10.1057/ap.2014.6",
+   "url": null,
+   "cited_in": [
+    "SCG-031"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "vandeth2014"
+  },
+  {
+   "id": "BIB-143",
+   "reference": "Verba, S., Schlozman, K. L., & Brady, H. E. (1995). Voice and equality: Civic voluntarism in American politics. Harvard University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Verba, S.",
+    "Schlozman, K. L.",
+    "Brady, H. E."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1995",
+   "year_numeric": 1995,
+   "title": "Voice and equality: Civic voluntarism in American politics",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Harvard University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-031"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "verba1995"
+  },
+  {
+   "id": "BIB-144",
+   "reference": "Wasserman, S., & Faust, K. (1994). Social network analysis: Methods and applications. Cambridge University Press.",
+   "type_group": "book_report_other",
+   "entry_type": "book",
+   "authors": [
+    "Wasserman, S.",
+    "Faust, K."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1994",
+   "year_numeric": 1994,
+   "title": "Social network analysis: Methods and applications",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": null,
+   "publisher": "Cambridge University Press",
+   "book_title": null,
+   "book_editors": null,
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-017",
+    "SCG-023"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "wasserman1994"
+  },
+  {
+   "id": "BIB-145",
+   "reference": "Weingrod, A. (1968). Patrons, patronage, and political parties. Comparative Studies in Society and History, 10(4), 377–400. https://doi.org/10.1017/S0010417500005004",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Weingrod, A."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1968",
+   "year_numeric": 1968,
+   "title": "Patrons, patronage, and political parties",
+   "container": "Comparative Studies in Society and History",
+   "volume": "10",
+   "issue": "4",
+   "pages": "377–400",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1017/S0010417500005004",
+   "doi_url": "https://doi.org/10.1017/S0010417500005004",
+   "url": null,
+   "cited_in": [
+    "SCG-042"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "weingrod1968"
+  },
+  {
+   "id": "BIB-146",
+   "reference": "Wellman, B., & Wortley, S. (1990). Different strokes from different folks: Community ties and social support. American Journal of Sociology, 96(3), 558–588. https://doi.org/10.1086/229572",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Wellman, B.",
+    "Wortley, S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1990",
+   "year_numeric": 1990,
+   "title": "Different strokes from different folks: Community ties and social support",
+   "container": "American Journal of Sociology",
+   "volume": "96",
+   "issue": "3",
+   "pages": "558–588",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1086/229572",
+   "doi_url": "https://doi.org/10.1086/229572",
+   "url": null,
+   "cited_in": [
+    "SCG-044"
+   ],
+   "parts": [
+    6
+   ],
+   "bibtex_key": "wellman1990"
+  },
+  {
+   "id": "BIB-147",
+   "reference": "Welzel, C., & Delhey, J. (2015). Generalizing trust: The benign force of emancipation. Journal of Cross-Cultural Psychology, 46(7), 875–896. https://doi.org/10.1177/0022022115588366",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Welzel, C.",
+    "Delhey, J."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2015",
+   "year_numeric": 2015,
+   "title": "Generalizing trust: The benign force of emancipation",
+   "container": "Journal of Cross-Cultural Psychology",
+   "volume": "46",
+   "issue": "7",
+   "pages": "875–896",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1177/0022022115588366",
+   "doi_url": "https://doi.org/10.1177/0022022115588366",
+   "url": null,
+   "cited_in": [
+    "SCG-010",
+    "SCG-013",
+    "SCG-014"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "welzel2015"
+  },
+  {
+   "id": "BIB-148",
+   "reference": "Wethington, E., & Kessler, R. C. (1986). Perceived support, received support, and adjustment to stressful life events. Journal of Health and Social Behavior, 27(1), 78–89. https://doi.org/10.2307/2136504",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Wethington, E.",
+    "Kessler, R. C."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1986",
+   "year_numeric": 1986,
+   "title": "Perceived support, received support, and adjustment to stressful life events",
+   "container": "Journal of Health and Social Behavior",
+   "volume": "27",
+   "issue": "1",
+   "pages": "78–89",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.2307/2136504",
+   "doi_url": "https://doi.org/10.2307/2136504",
+   "url": null,
+   "cited_in": [
+    "SCG-028"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "wethington1986"
+  },
+  {
+   "id": "BIB-149",
+   "reference": "Williamson, O. E. (2000). The new institutional economics: Taking stock, looking ahead. Journal of Economic Literature, 38(3), 595–613. https://doi.org/10.1257/jel.38.3.595",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Williamson, O. E."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "The new institutional economics: Taking stock, looking ahead",
+   "container": "Journal of Economic Literature",
+   "volume": "38",
+   "issue": "3",
+   "pages": "595–613",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1257/jel.38.3.595",
+   "doi_url": "https://doi.org/10.1257/jel.38.3.595",
+   "url": null,
+   "cited_in": [
+    "SCG-036"
+   ],
+   "parts": [
+    5
+   ],
+   "bibtex_key": "williamson2000"
+  },
+  {
+   "id": "BIB-150",
+   "reference": "Wilson, J. (2000). Volunteering. Annual Review of Sociology, 26, 215–240. https://doi.org/10.1146/annurev.soc.26.1.215",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Wilson, J."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "Volunteering",
+   "container": "Annual Review of Sociology",
+   "volume": "26",
+   "issue": null,
+   "pages": "215–240",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev.soc.26.1.215",
+   "doi_url": "https://doi.org/10.1146/annurev.soc.26.1.215",
+   "url": null,
+   "cited_in": [
+    "SCG-033"
+   ],
+   "parts": [
+    4
+   ],
+   "bibtex_key": "wilson2000"
+  },
+  {
+   "id": "BIB-151",
+   "reference": "Woolcock, M. (2001). The place of social capital in understanding social and economic outcomes. In J. F. Helliwell (Ed.), The contribution of human and social capital to sustained economic growth and well-being: International symposium report (pp. 65–88). Human Resources Development Canada; Organisation for Economic Co-operation and Development.",
+   "type_group": "book_chapter",
+   "entry_type": "chapter",
+   "authors": [
+    "Woolcock, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2001",
+   "year_numeric": 2001,
+   "title": "The place of social capital in understanding social and economic outcomes",
+   "container": null,
+   "volume": null,
+   "issue": null,
+   "pages": "pp. 65–88",
+   "publisher": "Human Resources Development Canada; Organisation for Economic Co-operation and Development",
+   "book_title": "The contribution of human and social capital to sustained economic growth and well-being: International symposium report",
+   "book_editors": "J. F. Helliwell",
+   "doi": null,
+   "doi_url": null,
+   "url": null,
+   "cited_in": [
+    "SCG-006",
+    "SCG-022"
+   ],
+   "parts": [
+    1
+   ],
+   "bibtex_key": "woolcock2001"
+  },
+  {
+   "id": "BIB-152",
+   "reference": "Woolcock, M. (2010). The rise and routinization of social capital, 1988–2008. Annual Review of Political Science, 13, 469–487. https://doi.org/10.1146/annurev.polisci.031108.094151",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Woolcock, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2010",
+   "year_numeric": 2010,
+   "title": "The rise and routinization of social capital, 1988–2008",
+   "container": "Annual Review of Political Science",
+   "volume": "13",
+   "issue": null,
+   "pages": "469–487",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1146/annurev.polisci.031108.094151",
+   "doi_url": "https://doi.org/10.1146/annurev.polisci.031108.094151",
+   "url": null,
+   "cited_in": [
+    "SCG-001"
+   ],
+   "parts": [
+    1
+   ],
+   "bibtex_key": "woolcock2010"
+  },
+  {
+   "id": "BIB-153",
+   "reference": "Woolcock, M., & Narayan, D. (2000). Social capital: Implications for development theory, research, and policy. The World Bank Research Observer, 15(2), 225–249. https://doi.org/10.1093/wbro/15.2.225",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Woolcock, M.",
+    "Narayan, D."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2000",
+   "year_numeric": 2000,
+   "title": "Social capital: Implications for development theory, research, and policy",
+   "container": "The World Bank Research Observer",
+   "volume": "15",
+   "issue": "2",
+   "pages": "225–249",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1093/wbro/15.2.225",
+   "doi_url": "https://doi.org/10.1093/wbro/15.2.225",
+   "url": null,
+   "cited_in": [
+    "SCG-001",
+    "SCG-039",
+    "SCG-047"
+   ],
+   "parts": [
+    1,
+    5,
+    7
+   ],
+   "bibtex_key": "woolcock2000"
+  },
+  {
+   "id": "BIB-154",
+   "reference": "Xue, X., Reed, W. R., & van Aert, R. C. M. (2025). Social capital and economic growth: A meta-analysis. Journal of Economic Surveys, 39(4), 1395–1432. https://doi.org/10.1111/joes.12660",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Xue, X.",
+    "Reed, W. R.",
+    "van Aert, R. C. M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2025",
+   "year_numeric": 2025,
+   "title": "Social capital and economic growth: A meta-analysis",
+   "container": "Journal of Economic Surveys",
+   "volume": "39",
+   "issue": "4",
+   "pages": "1395–1432",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1111/joes.12660",
+   "doi_url": "https://doi.org/10.1111/joes.12660",
+   "url": null,
+   "cited_in": [
+    "SCG-047"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "xue2025"
+  },
+  {
+   "id": "BIB-155",
+   "reference": "Yamagishi, T., & Yamagishi, M. (1994). Trust and commitment in the United States and Japan. Motivation and Emotion, 18(2), 129–166. https://doi.org/10.1007/BF02249397",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Yamagishi, T.",
+    "Yamagishi, M."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1994",
+   "year_numeric": 1994,
+   "title": "Trust and commitment in the United States and Japan",
+   "container": "Motivation and Emotion",
+   "volume": "18",
+   "issue": "2",
+   "pages": "129–166",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1007/BF02249397",
+   "doi_url": "https://doi.org/10.1007/BF02249397",
+   "url": null,
+   "cited_in": [
+    "SCG-004",
+    "SCG-010",
+    "SCG-011"
+   ],
+   "parts": [
+    2
+   ],
+   "bibtex_key": "yamagishi1994"
+  },
+  {
+   "id": "BIB-156",
+   "reference": "Zak, P. J., & Knack, S. (2001). Trust and growth. The Economic Journal, 111(470), 295–321. https://doi.org/10.1111/1468-0297.00609",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Zak, P. J.",
+    "Knack, S."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "2001",
+   "year_numeric": 2001,
+   "title": "Trust and growth",
+   "container": "The Economic Journal",
+   "volume": "111",
+   "issue": "470",
+   "pages": "295–321",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1111/1468-0297.00609",
+   "doi_url": "https://doi.org/10.1111/1468-0297.00609",
+   "url": null,
+   "cited_in": [
+    "SCG-047"
+   ],
+   "parts": [
+    7
+   ],
+   "bibtex_key": "zak2001"
+  },
+  {
+   "id": "BIB-157",
+   "reference": "Zimet, G. D., Dahlem, N. W., Zimet, S. G., & Farley, G. K. (1988). The Multidimensional Scale of Perceived Social Support. Journal of Personality Assessment, 52(1), 30–41. https://doi.org/10.1207/s15327752jpa5201_2",
+   "type_group": "journal_article",
+   "entry_type": "article",
+   "authors": [
+    "Zimet, G. D.",
+    "Dahlem, N. W.",
+    "Zimet, S. G.",
+    "Farley, G. K."
+   ],
+   "editors_in_author_position": false,
+   "corporate_author": null,
+   "year": "1988",
+   "year_numeric": 1988,
+   "title": "The Multidimensional Scale of Perceived Social Support",
+   "container": "Journal of Personality Assessment",
+   "volume": "52",
+   "issue": "1",
+   "pages": "30–41",
+   "publisher": null,
+   "book_title": null,
+   "book_editors": null,
+   "doi": "10.1207/s15327752jpa5201_2",
+   "doi_url": "https://doi.org/10.1207/s15327752jpa5201_2",
+   "url": null,
+   "cited_in": [
+    "SCG-028"
+   ],
+   "parts": [
+    3
+   ],
+   "bibtex_key": "zimet1988"
+  }
+ ]
+}

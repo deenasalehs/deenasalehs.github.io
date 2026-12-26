@@ -1,0 +1,10 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Rights holder: Dr. Deena Saleh.
+
+Scope. The licence applies to the original editorial content of "Social Capital: A Trilingual Academic Glossary", First Edition, Version 1.0 (DOI 10.5281/zenodo.25624668) as reproduced in these files: the definitions, notes, measurement guidance, terminology, selection and arrangement of entries, recommended citations, and the conceptual figures with their titles, captions and notes. You may share and adapt this material with attribution to the author and the edition, indicating if changes were made.
+
+Not covered. The works listed in the bibliography are cited for identification and discussion. They remain the property of their authors and publishers, and this licence does not extend to them. Consult their rights holders before reusing material from them.
+
+See the "Copyright and licensing statement" in the published edition for the full statement.
