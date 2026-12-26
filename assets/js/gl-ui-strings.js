@@ -307,8 +307,8 @@ window.GL_UI={
 },
 "map_counts": {
 "en": "289 recorded entries, 220 distinct links (69 listed by both entries, 151 by one entry only).",
-"ar": "مدخلات مسجلة: 289، وروابط مختلفة: 220 (69 منها مذكورة في المدخلين، و151 في مدخل واحد فقط).",
-"tr": "289 kayıtlı giriş, 220 ayrı bağlantı (69 bağlantı her iki madde tarafından, 151 bağlantı yalnızca bir madde tarafından listelenir)."
+"ar": "مدخلات مسجلة: 289، و220 رابطًا فريدًا (69 منها مذكورة في المدخلين، و151 في مدخل واحد فقط).",
+"tr": "289 kayıtlı giriş, 220 benzersiz bağlantı (69 bağlantı her iki madde tarafından, 151 bağlantı yalnızca bir madde tarafından listelenir)."
 },
 "map_method": {
 "en": "The connections represent related-concept references recorded in the glossary. They do not indicate causal relationships, statistical associations or theoretical hierarchies.",
