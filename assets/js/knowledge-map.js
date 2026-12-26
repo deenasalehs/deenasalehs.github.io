@@ -9,7 +9,7 @@
   var PW = 290, GAP = 14, PAD = 16, ROWH = 44, HEAD = 52;
   var W = PAD * 2 + 4 * PW + 3 * GAP;
   var P1H = HEAD + 9 * ROWH + 8, P2H = HEAD + 4 * ROWH + 8, ROW2Y = PAD + P1H + 16;
-  var H = ROW2Y + P2H + 78;
+  var H = ROW2Y + P2H + 122;
   var ST = { lang: GL.lang(), focus: GL.params.get('focus') || null, hidden: {}, zoom: 1, q: '' };
   var D, N, byid = {}, nodes = [], edges = [], adj = {}, svgEl, nodeEls = {}, edgeEls = [];
   var ZOOMS = [0.8, 1, 1.25, 1.5, 2, 2.5, 3];
@@ -66,7 +66,7 @@
     function X(x) { return rtl ? W - x : x; }
     var svg = sv('svg', { xmlns: NS, viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, role: interactive ? 'group' : 'img', 'aria-label': interactive ? GL.t('map_title', lang) : null, 'font-family': "Inter, 'Segoe UI', Arial, 'Noto Naskh Arabic', sans-serif" });
     svg.appendChild(sv('title', null, [GL.t('map_title', lang) + ' · ' + GL.t('glossary_title', lang)]));
-    svg.appendChild(sv('desc', null, [GL.t('map_counts', lang) + ' ' + GL.t('map_legend_note', lang)]));
+    svg.appendChild(sv('desc', null, [GL.t('map_counts', lang) + ' ' + GL.t('map_method', lang)]));
     svg.appendChild(sv('rect', { x: 0, y: 0, width: W, height: H, fill: '#fbfaf8' }));
     var gP = sv('g'), gE = sv('g', { fill: 'none' }), gN = sv('g'), gT = sv('g');
     svg.appendChild(gP); svg.appendChild(gE); svg.appendChild(gN); svg.appendChild(gT);
@@ -143,6 +143,9 @@
     var fy = ROW2Y + P2H + 22;
     wrapMax(GL.t('map_counts', lang), 150).forEach(function (s, i) { gT.appendChild(sv('text', { x: X(PAD + 4), y: fy + i * 15, 'font-size': 11.5, fill: '#3a3a3a', 'text-anchor': 'start', direction: rtl ? 'rtl' : 'ltr' }, [s])); });
     fy += 18;
+    var ml = wrapMax(GL.t('map_method', lang), 150);
+    ml.forEach(function (s, i) { gT.appendChild(sv('text', { x: X(PAD + 4), y: fy + i * 15, 'font-size': 11.5, fill: '#3a3a3a', 'text-anchor': 'start', direction: rtl ? 'rtl' : 'ltr' }, [s])); });
+    fy += ml.length * 15 + 6;
     wrapMax(GL.t('map_source', lang), 150).forEach(function (s, i) { gT.appendChild(sv('text', { x: X(PAD + 4), y: fy + i * 15, 'font-size': 11, fill: '#5c5c5c', 'text-anchor': 'start', direction: rtl ? 'rtl' : 'ltr' }, [s])); });
     fy += 16;
     gT.appendChild(sv('text', { x: X(PAD + 4), y: fy + 2, 'font-size': 11, fill: '#5c5c5c', 'text-anchor': rtl ? 'end' : 'start', direction: 'ltr' }, ['CC BY 4.0 · © Dr. Deena Saleh · deenasaleh.com/resources/knowledge-map/']));

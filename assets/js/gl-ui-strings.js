@@ -1,4 +1,4 @@
-/* Interface strings for the glossary tools. English approved wording where marked in the register; Arabic and Turkish labels are drafts awaiting the author's review. */
+/* Interface strings for the glossary tools. English approved wording where marked in the register; Arabic and Turkish labels were approved by the author, with corrections applied, on 26 December 2026. */
 window.GL_UI={
 "lang_en": {
 "en": "English",
@@ -67,8 +67,8 @@ window.GL_UI={
 },
 "references": {
 "en": "Sources cited in this entry",
-"ar": "المصادر المذكورة في هذا المدخل",
-"tr": "Bu maddede atıf yapılan kaynaklar"
+"ar": "المصادر المستشهد بها في هذا المدخل",
+"tr": "Bu maddede atıfta bulunulan kaynaklar"
 },
 "related": {
 "en": "Related concepts",
@@ -77,13 +77,13 @@ window.GL_UI={
 },
 "open_entry": {
 "en": "Open the glossary entry",
-"ar": "افتح مدخل المعجم",
+"ar": "عرض المدخل في المعجم",
 "tr": "Sözlük maddesini aç"
 },
 "cite_entry": {
 "en": "Cite this entry",
-"ar": "استشهد بهذا المدخل",
-"tr": "Bu maddeye atıf yap"
+"ar": "كيفية الاستشهاد بهذا المدخل",
+"tr": "Bu maddeye nasıl atıf yapılır?"
 },
 "copy": {
 "en": "Copy",
@@ -167,13 +167,13 @@ window.GL_UI={
 },
 "cmp_links": {
 "en": "Recorded related-concept links",
-"ar": "الروابط المسجلة بين المفاهيم",
-"tr": "Kayıtlı ilgili kavram bağlantıları"
+"ar": "الروابط بين المفاهيم ذات الصلة",
+"tr": "Kavramlar arasındaki kayıtlı bağlantılar"
 },
 "cmp_link_both": {
 "en": "Each entry lists the other as a related concept.",
 "ar": "يذكر كل مدخل المفهوم الآخر ضمن المفاهيم ذات الصلة.",
-"tr": "Her madde diğerini ilgili kavram olarak listeler."
+"tr": "Her iki maddede de diğer kavram, ilgili kavramlar arasında yer alır."
 },
 "cmp_link_a": {
 "en": "{a} lists {b} as a related concept. {b} does not list {a}.",
@@ -183,7 +183,7 @@ window.GL_UI={
 "cmp_link_none": {
 "en": "Neither entry lists the other as a related concept.",
 "ar": "لا يذكر أي من المدخلين المفهوم الآخر ضمن المفاهيم ذات الصلة.",
-"tr": "Hiçbir madde diğerini ilgili kavram olarak listelemez."
+"tr": "Maddelerin hiçbirinde diğer kavram, ilgili kavramlar arasında yer almaz."
 },
 "cmp_cite": {
 "en": "Citing the entries",
@@ -202,7 +202,7 @@ window.GL_UI={
 },
 "map_full": {
 "en": "Full network",
-"ar": "الشبكة كاملة",
+"ar": "الشبكة الكاملة",
 "tr": "Tüm ağ"
 },
 "map_focus": {
@@ -248,7 +248,7 @@ window.GL_UI={
 "map_legend": {
 "en": "Legend",
 "ar": "مفتاح الرموز",
-"tr": "Açıklama"
+"tr": "Harita açıklamaları"
 },
 "map_legend_node": {
 "en": "Each circle is one concept. The number is its part.",
@@ -257,7 +257,7 @@ window.GL_UI={
 },
 "map_legend_link": {
 "en": "A line joins two concepts recorded as related.",
-"ar": "يصل الخط بين مفهومين مسجّلين بوصفهما ذوي صلة.",
+"ar": "يربط كل خط بين مفهومين ورد أحدهما ضمن المفاهيم ذات الصلة بالآخر.",
 "tr": "Bir çizgi, ilgili olarak kaydedilmiş iki kavramı birleştirir."
 },
 "map_legend_size": {
@@ -273,7 +273,7 @@ window.GL_UI={
 "map_linked": {
 "en": "Linked concepts",
 "ar": "المفاهيم المرتبطة",
-"tr": "Bağlantılı kavramlar"
+"tr": "İlişkili kavramlar"
 },
 "map_both": {
 "en": "listed by both entries",
@@ -287,8 +287,8 @@ window.GL_UI={
 },
 "map_links_count": {
 "en": "distinct links",
-"ar": "رابطًا مختلفًا",
-"tr": "ayrı bağlantı"
+"ar": "رابطًا فريدًا",
+"tr": "benzersiz bağlantı"
 },
 "map_download": {
 "en": "Download the map",
@@ -298,7 +298,7 @@ window.GL_UI={
 "map_select_hint": {
 "en": "Select a concept to see its neighbours.",
 "ar": "حدّد مفهومًا لعرض المفاهيم المرتبطة به.",
-"tr": "Komşu kavramları görmek için bir kavram seçin."
+"tr": "İlişkili kavramları görmek için bir kavram seçin."
 },
 "map_source": {
 "en": "Source: Social Capital: A Trilingual Academic Glossary, First Edition, Version 1.0, DOI 10.5281/zenodo.25624668.",
@@ -309,5 +309,10 @@ window.GL_UI={
 "en": "289 recorded entries, 220 distinct links (69 listed by both entries, 151 by one entry only).",
 "ar": "مدخلات مسجلة: 289، وروابط مختلفة: 220 (69 منها مذكورة في المدخلين، و151 في مدخل واحد فقط).",
 "tr": "289 kayıtlı giriş, 220 ayrı bağlantı (69 bağlantı her iki madde tarafından, 151 bağlantı yalnızca bir madde tarafından listelenir)."
+},
+"map_method": {
+"en": "The connections represent related-concept references recorded in the glossary. They do not indicate causal relationships, statistical associations or theoretical hierarchies.",
+"ar": "تمثل الروابط الإحالات إلى المفاهيم ذات الصلة الواردة في المعجم، ولا تدل على علاقات سببية أو ارتباطات إحصائية أو تراتبية نظرية.",
+"tr": "Bağlantılar, sözlükte yer alan ilgili kavramlara yapılan göndermeleri temsil eder. Nedensel ilişkileri, istatistiksel bağlantıları veya kuramsal hiyerarşileri göstermez."
 }
 };
